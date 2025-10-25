@@ -1,16 +1,24 @@
 import { Heart, Target, Eye, Sparkles } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
-
 const About = () => {
-  const values = [
-    { icon: Heart, title: "Compassion", description: "We act with empathy and care for all" },
-    { icon: Sparkles, title: "Integrity", description: "We uphold honesty in all we do" },
-    { icon: Target, title: "Respect", description: "We honor every individual's dignity" },
-    { icon: Eye, title: "Transparency", description: "We operate with openness and accountability" },
-  ];
-
-  return (
-    <section id="about" className="py-20 bg-muted/30">
+  const values = [{
+    icon: Heart,
+    title: "Compassion",
+    description: "We act with empathy and care for all"
+  }, {
+    icon: Sparkles,
+    title: "Integrity",
+    description: "We uphold honesty in all we do"
+  }, {
+    icon: Target,
+    title: "Respect",
+    description: "We honor every individual's dignity"
+  }, {
+    icon: Eye,
+    title: "Transparency",
+    description: "We operate with openness and accountability"
+  }];
+  return <section id="about" className="py-20 bg-muted/30">
       <div className="container mx-auto px-4">
         <div className="max-w-6xl mx-auto">
           {/* Vision & Mission */}
@@ -18,9 +26,7 @@ const About = () => {
             <h2 className="text-4xl md:text-5xl font-bold text-primary">
               About Us
             </h2>
-            <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
-              Building a future where every individual thrives
-            </p>
+            <p className="text-muted-foreground text-lg max-w-3xl mx-auto">We Rise by Lifting Others.</p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-8 mb-16">
@@ -65,11 +71,7 @@ const About = () => {
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {values.map((value, index) => (
-              <Card
-                key={index}
-                className="text-center hover:shadow-lg transition-all hover:-translate-y-1 border-border"
-              >
+            {values.map((value, index) => <Card key={index} className="text-center hover:shadow-lg transition-all hover:-translate-y-1 border-border">
                 <CardContent className="p-6">
                   <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
                     <value.icon className="w-8 h-8 text-primary" />
@@ -77,13 +79,10 @@ const About = () => {
                   <h4 className="font-bold text-lg mb-2">{value.title}</h4>
                   <p className="text-sm text-muted-foreground">{value.description}</p>
                 </CardContent>
-              </Card>
-            ))}
+              </Card>)}
           </div>
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default About;
