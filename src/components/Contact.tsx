@@ -1,0 +1,157 @@
+import { Mail, MapPin, Phone } from "lucide-react";
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import { useToast } from "@/hooks/use-toast";
+
+const Contact = () => {
+  const { toast } = useToast();
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    toast({
+      title: "Message sent!",
+      description: "We'll get back to you as soon as possible.",
+    });
+  };
+
+  return (
+    <section id="contact" className="py-20 bg-muted/30">
+      <div className="container mx-auto px-4">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-16 space-y-4">
+            <h2 className="text-4xl md:text-5xl font-bold text-primary">
+              Contact Us
+            </h2>
+            <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
+              Have questions or want to get involved? We'd love to hear from you
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-12">
+            <div className="space-y-8">
+              <div>
+                <h3 className="text-2xl font-bold mb-6 text-primary">Get in Touch</h3>
+                <p className="text-foreground/80 leading-relaxed mb-8">
+                  Whether you're interested in volunteering, partnering with us, or
+                  learning more about our programs, we're here to connect.
+                </p>
+              </div>
+
+              <div className="space-y-6">
+                <Card className="border-primary/20">
+                  <CardContent className="p-6 flex items-start gap-4">
+                    <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                      <Mail className="w-6 h-6 text-primary" />
+                    </div>
+                    <div>
+                      <h4 className="font-semibold mb-1">Email</h4>
+                      <p className="text-sm text-muted-foreground">
+                        info@lenityhearts.org
+                      </p>
+                    </div>
+                  </CardContent>
+                </Card>
+
+                <Card className="border-secondary/20">
+                  <CardContent className="p-6 flex items-start gap-4">
+                    <div className="w-12 h-12 bg-secondary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                      <Phone className="w-6 h-6 text-secondary" />
+                    </div>
+                    <div>
+                      <h4 className="font-semibold mb-1">Phone</h4>
+                      <p className="text-sm text-muted-foreground">
+                        +256 XXX XXX XXX
+                      </p>
+                    </div>
+                  </CardContent>
+                </Card>
+
+                <Card className="border-accent/20">
+                  <CardContent className="p-6 flex items-start gap-4">
+                    <div className="w-12 h-12 bg-accent/10 rounded-full flex items-center justify-center flex-shrink-0">
+                      <MapPin className="w-6 h-6 text-accent" />
+                    </div>
+                    <div>
+                      <h4 className="font-semibold mb-1">Location</h4>
+                      <p className="text-sm text-muted-foreground">
+                        Kampala, Uganda
+                      </p>
+                    </div>
+                  </CardContent>
+                </Card>
+              </div>
+            </div>
+
+            <Card className="border-border shadow-lg">
+              <CardContent className="p-8">
+                <form onSubmit={handleSubmit} className="space-y-6">
+                  <div>
+                    <label htmlFor="name" className="block text-sm font-medium mb-2">
+                      Your Name
+                    </label>
+                    <Input
+                      id="name"
+                      placeholder="John Doe"
+                      required
+                      className="w-full"
+                    />
+                  </div>
+
+                  <div>
+                    <label htmlFor="email" className="block text-sm font-medium mb-2">
+                      Email Address
+                    </label>
+                    <Input
+                      id="email"
+                      type="email"
+                      placeholder="john@example.com"
+                      required
+                      className="w-full"
+                    />
+                  </div>
+
+                  <div>
+                    <label htmlFor="subject" className="block text-sm font-medium mb-2">
+                      Subject
+                    </label>
+                    <Input
+                      id="subject"
+                      placeholder="How can we help?"
+                      required
+                      className="w-full"
+                    />
+                  </div>
+
+                  <div>
+                    <label htmlFor="message" className="block text-sm font-medium mb-2">
+                      Message
+                    </label>
+                    <Textarea
+                      id="message"
+                      placeholder="Tell us more about your interest..."
+                      rows={5}
+                      required
+                      className="w-full resize-none"
+                    />
+                  </div>
+
+                  <Button
+                    type="submit"
+                    className="w-full bg-primary hover:bg-primary/90"
+                    size="lg"
+                  >
+                    Send Message
+                  </Button>
+                </form>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Contact;
