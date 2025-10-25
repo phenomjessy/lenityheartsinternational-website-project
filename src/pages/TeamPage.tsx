@@ -1,0 +1,115 @@
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
+import { Card, CardContent } from "@/components/ui/card";
+import { Mail, Linkedin } from "lucide-react";
+
+const TeamPage = () => {
+  const teamMembers = [
+    {
+      name: "Jessy Ssekyewa",
+      role: "Founder & Executive Director",
+      bio: "Passionate about community empowerment and sustainable development, Jessy founded Lenity Hearts International with a vision to create lasting impact across Africa. With a background in youth leadership and social innovation, she leads the organization's strategic direction and program implementation.",
+      email: "jessy@lenityhearts.org"
+    },
+    // Add more team members as needed
+  ];
+
+  return (
+    <div className="min-h-screen">
+      <Navbar />
+      
+      {/* Hero Section */}
+      <section className="pt-32 pb-20 bg-gradient-to-r from-primary to-secondary text-white">
+        <div className="container mx-auto px-4 text-center">
+          <h1 className="text-5xl md:text-6xl font-bold mb-6">Our Team</h1>
+          <p className="text-xl md:text-2xl text-white/90 max-w-3xl mx-auto">
+            Meet the passionate individuals driving positive change
+          </p>
+        </div>
+      </section>
+
+      {/* Team Members */}
+      <section className="py-20 bg-background">
+        <div className="container mx-auto px-4">
+          <div className="max-w-6xl mx-auto">
+            <div className="text-center mb-16">
+              <h2 className="text-4xl font-bold text-primary mb-4">Leadership Team</h2>
+              <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+                Our dedicated team combines expertise, passion, and commitment to drive our mission forward
+              </p>
+            </div>
+
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {teamMembers.map((member, index) => (
+                <Card key={index} className="hover:shadow-xl transition-shadow border-border">
+                  <CardContent className="p-8">
+                    {/* Profile Image Placeholder */}
+                    <div className="w-32 h-32 bg-gradient-to-br from-primary to-secondary rounded-full mx-auto mb-6 flex items-center justify-center">
+                      <span className="text-4xl font-bold text-white">
+                        {member.name.split(' ').map(n => n[0]).join('')}
+                      </span>
+                    </div>
+                    
+                    <div className="text-center mb-4">
+                      <h3 className="text-2xl font-bold text-foreground mb-2">
+                        {member.name}
+                      </h3>
+                      <p className="text-primary font-semibold mb-4">{member.role}</p>
+                    </div>
+                    
+                    <p className="text-foreground/80 text-sm leading-relaxed mb-6">
+                      {member.bio}
+                    </p>
+                    
+                    <div className="flex justify-center gap-4">
+                      <a
+                        href={`mailto:${member.email}`}
+                        className="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center hover:bg-primary/20 transition-colors"
+                      >
+                        <Mail className="w-5 h-5 text-primary" />
+                      </a>
+                      <a
+                        href="#"
+                        className="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center hover:bg-primary/20 transition-colors"
+                      >
+                        <Linkedin className="w-5 h-5 text-primary" />
+                      </a>
+                    </div>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Join Our Team */}
+      <section className="py-20 bg-muted/30">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto text-center">
+            <h2 className="text-4xl font-bold text-primary mb-6">Join Our Team</h2>
+            <p className="text-lg text-foreground/80 mb-8 leading-relaxed">
+              We're always looking for passionate individuals who share our vision. Whether as 
+              volunteers, interns, or staff members, there are many ways to contribute your skills 
+              and expertise to our mission.
+            </p>
+            <div className="space-y-2">
+              <p className="text-foreground/70">
+                Interested in working with us?
+              </p>
+              <p className="text-lg">
+                <a href="mailto:careers@lenityhearts.org" className="text-primary hover:underline font-semibold">
+                  careers@lenityhearts.org
+                </a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+    </div>
+  );
+};
+
+export default TeamPage;
