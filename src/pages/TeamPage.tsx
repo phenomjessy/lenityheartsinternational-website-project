@@ -8,7 +8,7 @@ const TeamPage = () => {
     {
       name: "Jessy Ssekyewa",
       role: "Founder & Executive Director",
-      bio: "Passionate about community empowerment and sustainable development, Jessy founded Lenity Hearts International with a vision to create lasting impact across Africa. With a background in youth leadership and social innovation, she leads the organization's strategic direction and program implementation.",
+      bio: "Passionate about community empowerment and sustainable development, Jessy founded Lenity Hearts International with a vision to create lasting impact across Africa. With a background in youth leadership and social innovation, he leads the organization's strategic direction and program implementation.",
       email: "jessy@lenityhearts.org",
       linkedin: "https://www.linkedin.com/in/ssekyewa-jessy-20a4b0206/"
     },
