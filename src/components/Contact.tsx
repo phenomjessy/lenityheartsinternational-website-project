@@ -48,7 +48,7 @@ const Contact = () => {
                     <div>
                       <h4 className="font-semibold mb-1">Email</h4>
                       <p className="text-sm text-muted-foreground">
-                        info@lenityhearts.org
+                        lenityheartsinternational@gmail.com
                       </p>
                     </div>
                   </CardContent>
@@ -62,7 +62,7 @@ const Contact = () => {
                     <div>
                       <h4 className="font-semibold mb-1">Phone</h4>
                       <p className="text-sm text-muted-foreground">
-                        +256 XXX XXX XXX
+                        +256784686120
                       </p>
                     </div>
                   </CardContent>

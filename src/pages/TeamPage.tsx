@@ -9,7 +9,8 @@ const TeamPage = () => {
       name: "Jessy Ssekyewa",
       role: "Founder & Executive Director",
       bio: "Passionate about community empowerment and sustainable development, Jessy founded Lenity Hearts International with a vision to create lasting impact across Africa. With a background in youth leadership and social innovation, she leads the organization's strategic direction and program implementation.",
-      email: "jessy@lenityhearts.org"
+      email: "jessy@lenityhearts.org",
+      linkedin: "https://www.linkedin.com/in/ssekyewa-jessy-20a4b0206/"
     },
     // Add more team members as needed
   ];
@@ -68,12 +69,16 @@ const TeamPage = () => {
                       >
                         <Mail className="w-5 h-5 text-primary" />
                       </a>
-                      <a
-                        href="#"
-                        className="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center hover:bg-primary/20 transition-colors"
-                      >
-                        <Linkedin className="w-5 h-5 text-primary" />
-                      </a>
+                      {member.linkedin && (
+                        <a
+                          href={member.linkedin}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center hover:bg-primary/20 transition-colors"
+                        >
+                          <Linkedin className="w-5 h-5 text-primary" />
+                        </a>
+                      )}
                     </div>
                   </CardContent>
                 </Card>
