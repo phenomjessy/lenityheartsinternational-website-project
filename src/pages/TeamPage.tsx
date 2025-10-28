@@ -7,9 +7,9 @@ import jessyPhoto from "@/assets/jessy.jpg";
 const TeamPage = () => {
   const teamMembers = [
     {
-      name: "Jessy Ssekyewa",
-      role: "Founder & Executive Director",
-      bio: "Passionate about community empowerment and sustainable development, Jessy founded Lenity Hearts International with a vision to create lasting impact across Africa. With a background in youth leadership and social innovation, he leads the organization's strategic direction and program implementation.",
+      name: "Ssekyewa Jessy",
+      role: "Co-Founder & Executive Director",
+      bio: "Jessy is an educator, community leader, and advocate for social transformation. With a background in Education (Mathematics & Geography), he has dedicated his work to empowering young people, supporting girls in schools, and promoting environmental conservation. Jessy believes in leadership rooted in compassion and service, and he continues to guide Lenity Hearts International with a strong commitment to transparency, collaboration, and growth. His vision is simple but powerful — when one person rises, a community rises with them.",
       email: "jessy@lenityhearts.org",
       linkedin: "https://www.linkedin.com/in/ssekyewa-jessy-20a4b0206/",
       photo: jessyPhoto
