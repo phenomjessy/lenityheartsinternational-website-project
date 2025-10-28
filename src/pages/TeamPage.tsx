@@ -2,6 +2,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { Card, CardContent } from "@/components/ui/card";
 import { Mail, Linkedin } from "lucide-react";
+import jessyPhoto from "@/assets/jessy.jpg";
 
 const TeamPage = () => {
   const teamMembers = [
@@ -10,7 +11,8 @@ const TeamPage = () => {
       role: "Founder & Executive Director",
       bio: "Passionate about community empowerment and sustainable development, Jessy founded Lenity Hearts International with a vision to create lasting impact across Africa. With a background in youth leadership and social innovation, he leads the organization's strategic direction and program implementation.",
       email: "jessy@lenityhearts.org",
-      linkedin: "https://www.linkedin.com/in/ssekyewa-jessy-20a4b0206/"
+      linkedin: "https://www.linkedin.com/in/ssekyewa-jessy-20a4b0206/",
+      photo: jessyPhoto
     },
     // Add more team members as needed
   ];
@@ -44,11 +46,21 @@ const TeamPage = () => {
               {teamMembers.map((member, index) => (
                 <Card key={index} className="hover:shadow-xl transition-shadow border-border">
                   <CardContent className="p-8">
-                    {/* Profile Image Placeholder */}
-                    <div className="w-32 h-32 bg-gradient-to-br from-primary to-secondary rounded-full mx-auto mb-6 flex items-center justify-center">
-                      <span className="text-4xl font-bold text-white">
-                        {member.name.split(' ').map(n => n[0]).join('')}
-                      </span>
+                    {/* Profile Image */}
+                    <div className="w-32 h-32 rounded-full mx-auto mb-6 overflow-hidden">
+                      {member.photo ? (
+                        <img 
+                          src={member.photo} 
+                          alt={member.name}
+                          className="w-full h-full object-cover"
+                        />
+                      ) : (
+                        <div className="w-full h-full bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
+                          <span className="text-4xl font-bold text-white">
+                            {member.name.split(' ').map(n => n[0]).join('')}
+                          </span>
+                        </div>
+                      )}
                     </div>
                     
                     <div className="text-center mb-4">
