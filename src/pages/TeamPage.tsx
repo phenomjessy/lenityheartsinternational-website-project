@@ -20,6 +20,12 @@ const TeamPage = () => {
       bio: "Moses is a farmer, leader, procurement professional, and strong supporter of sustainable development. He is deeply passionate about environment protection and community empowerment. At Lenity Hearts International, he ensures coordination, communication, and organizational structure within the team. Beyond leadership, Moses is a sportsman and entrepreneur with a heart for service and youth development. He believes that change begins when people are willing to step forward and take responsibility for their communities.",
       email: "moses@lenityhearts.org"
     },
+    {
+      name: "Nabibisi Racheal",
+      role: "Co-Founder & Treasurer",
+      bio: "Racheal holds a Bachelor's Degree in Arts with Education from Makerere University and is a professional teacher. She is passionate about children's welfare, women empowerment, and strengthening community well-being. As the organization's Treasurer, she maintains financial accountability and ensures transparency in all resource management. She also oversees welfare and support systems during community activities. Racheal values dignity, respect, and professionalism — and she brings warmth, clarity, and structure to the work we do.",
+      email: "racheal@lenityhearts.org"
+    },
   ];
 
   return (
