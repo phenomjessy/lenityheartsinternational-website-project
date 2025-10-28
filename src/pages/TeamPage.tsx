@@ -14,7 +14,12 @@ const TeamPage = () => {
       linkedin: "https://www.linkedin.com/in/ssekyewa-jessy-20a4b0206/",
       photo: jessyPhoto
     },
-    // Add more team members as needed
+    {
+      name: "Muwanguzi Moses",
+      role: "Co-Founder & Secretary General",
+      bio: "Moses is a farmer, leader, procurement professional, and strong supporter of sustainable development. He is deeply passionate about environment protection and community empowerment. At Lenity Hearts International, he ensures coordination, communication, and organizational structure within the team. Beyond leadership, Moses is a sportsman and entrepreneur with a heart for service and youth development. He believes that change begins when people are willing to step forward and take responsibility for their communities.",
+      email: "moses@lenityhearts.org"
+    },
   ];
 
   return (
