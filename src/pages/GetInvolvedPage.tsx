@@ -71,9 +71,23 @@ const GetInvolvedPage = () => {
                       <Mail className="mr-2 w-5 h-5" />
                       Express Interest
                     </Button>
-                    <p className="text-sm text-center text-muted-foreground">
-                      Or email us at: volunteer@lenityhearts.org
-                    </p>
+                    <div className="text-sm text-center text-muted-foreground space-y-1">
+                      <p>Or contact us:</p>
+                      <p>
+                        <a href="mailto:lenityheartsinternational@gmail.com" className="hover:text-secondary transition-colors">
+                          lenityheartsinternational@gmail.com
+                        </a>
+                      </p>
+                      <p>
+                        <a href="tel:+256784686120" className="hover:text-secondary transition-colors">
+                          +256 784 686 120
+                        </a>
+                        {" / "}
+                        <a href="tel:+256759489853" className="hover:text-secondary transition-colors">
+                          +256 759 489 853
+                        </a>
+                      </p>
+                    </div>
                   </div>
                 </CardContent>
               </Card>
@@ -92,9 +106,23 @@ const GetInvolvedPage = () => {
                       <School className="mr-2 w-5 h-5" />
                       Request Partnership Info
                     </Button>
-                    <p className="text-sm text-center text-muted-foreground">
-                      Or call us at: +256 XXX XXX XXX
-                    </p>
+                    <div className="text-sm text-center text-muted-foreground space-y-1">
+                      <p>Or contact us:</p>
+                      <p>
+                        <a href="mailto:lenityheartsinternational@gmail.com" className="hover:text-primary transition-colors">
+                          lenityheartsinternational@gmail.com
+                        </a>
+                      </p>
+                      <p>
+                        <a href="tel:+256784686120" className="hover:text-primary transition-colors">
+                          +256 784 686 120
+                        </a>
+                        {" / "}
+                        <a href="tel:+256759489853" className="hover:text-primary transition-colors">
+                          +256 759 489 853
+                        </a>
+                      </p>
+                    </div>
                   </div>
                 </CardContent>
               </Card>
@@ -191,10 +219,22 @@ const GetInvolvedPage = () => {
                       <Heart className="mr-2 w-5 h-5" />
                       Donate Now
                     </Button>
-                    <div className="text-center">
-                      <p className="text-sm text-muted-foreground mb-2">Contact us for donation information:</p>
-                      <p className="text-sm font-medium">info@lenityhearts.org</p>
-                      <p className="text-sm font-medium">+256 XXX XXX XXX</p>
+                    <div className="text-center space-y-2">
+                      <p className="text-sm text-muted-foreground">Contact us for donation information:</p>
+                      <p className="text-sm font-medium">
+                        <a href="mailto:lenityheartsinternational@gmail.com" className="hover:text-accent transition-colors">
+                          lenityheartsinternational@gmail.com
+                        </a>
+                      </p>
+                      <p className="text-sm font-medium">
+                        <a href="tel:+256784686120" className="hover:text-accent transition-colors">
+                          +256 784 686 120
+                        </a>
+                        {" / "}
+                        <a href="tel:+256759489853" className="hover:text-accent transition-colors">
+                          +256 759 489 853
+                        </a>
+                      </p>
                     </div>
                   </div>
                 </CardContent>
@@ -212,14 +252,21 @@ const GetInvolvedPage = () => {
           <p className="text-xl mb-8 max-w-2xl mx-auto text-white/90">
             We'd love to hear from you. Reach out to discuss how you can get involved.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-            <div className="flex items-center gap-2">
+          <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
+            <a href="mailto:lenityheartsinternational@gmail.com" className="flex items-center gap-2 hover:text-white/80 transition-colors">
               <Mail className="w-5 h-5" />
-              <span>info@lenityhearts.org</span>
-            </div>
-            <div className="flex items-center gap-2">
-              <Phone className="w-5 h-5" />
-              <span>+256 XXX XXX XXX</span>
+              <span>lenityheartsinternational@gmail.com</span>
+            </a>
+            <div className="flex items-center gap-4">
+              <a href="tel:+256784686120" className="flex items-center gap-2 hover:text-white/80 transition-colors">
+                <Phone className="w-5 h-5" />
+                <span>+256 784 686 120</span>
+              </a>
+              <span>/</span>
+              <a href="tel:+256759489853" className="flex items-center gap-2 hover:text-white/80 transition-colors">
+                <Phone className="w-5 h-5" />
+                <span>+256 759 489 853</span>
+              </a>
             </div>
           </div>
         </div>

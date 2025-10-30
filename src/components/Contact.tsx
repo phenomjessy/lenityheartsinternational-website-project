@@ -48,7 +48,9 @@ const Contact = () => {
                     <div>
                       <h4 className="font-semibold mb-1">Email</h4>
                       <p className="text-sm text-muted-foreground">
-                        lenityheartsinternational@gmail.com
+                        <a href="mailto:lenityheartsinternational@gmail.com" className="hover:text-primary transition-colors break-all">
+                          lenityheartsinternational@gmail.com
+                        </a>
                       </p>
                     </div>
                   </CardContent>
@@ -60,10 +62,19 @@ const Contact = () => {
                       <Phone className="w-6 h-6 text-secondary" />
                     </div>
                     <div>
-                      <h4 className="font-semibold mb-1">Phone</h4>
-                      <p className="text-sm text-muted-foreground">
-                        +256784686120
-                      </p>
+                      <h4 className="font-semibold mb-2">Phone</h4>
+                      <div className="space-y-1">
+                        <p className="text-sm text-muted-foreground">
+                          <a href="tel:+256784686120" className="hover:text-secondary transition-colors">
+                            +256 784 686 120
+                          </a>
+                        </p>
+                        <p className="text-sm text-muted-foreground">
+                          <a href="tel:+256759489853" className="hover:text-secondary transition-colors">
+                            +256 759 489 853
+                          </a>
+                        </p>
+                      </div>
                     </div>
                   </CardContent>
                 </Card>

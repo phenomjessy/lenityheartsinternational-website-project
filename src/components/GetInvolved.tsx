@@ -1,4 +1,4 @@
-import { Heart, HandHeart, Handshake } from "lucide-react";
+import { Heart, HandHeart, Handshake, Mail, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 
@@ -82,6 +82,38 @@ const GetInvolved = () => {
                 </CardContent>
               </Card>
             ))}
+          </div>
+
+          <div className="mt-16 text-center space-y-4">
+            <p className="text-lg text-muted-foreground">
+              Ready to make a difference? Contact us today:
+            </p>
+            <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
+              <a 
+                href="mailto:lenityheartsinternational@gmail.com" 
+                className="flex items-center gap-2 text-foreground hover:text-primary transition-colors"
+              >
+                <Mail className="w-5 h-5" />
+                <span className="text-sm">lenityheartsinternational@gmail.com</span>
+              </a>
+              <div className="flex items-center gap-4">
+                <a 
+                  href="tel:+256784686120" 
+                  className="flex items-center gap-2 text-foreground hover:text-secondary transition-colors"
+                >
+                  <Phone className="w-5 h-5" />
+                  <span className="text-sm">+256 784 686 120</span>
+                </a>
+                <span className="text-muted-foreground">/</span>
+                <a 
+                  href="tel:+256759489853" 
+                  className="flex items-center gap-2 text-foreground hover:text-secondary transition-colors"
+                >
+                  <Phone className="w-5 h-5" />
+                  <span className="text-sm">+256 759 489 853</span>
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </div>
