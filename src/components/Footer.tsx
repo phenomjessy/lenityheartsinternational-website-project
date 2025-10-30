@@ -1,4 +1,4 @@
-import { Heart } from "lucide-react";
+import { Heart, Mail, Phone } from "lucide-react";
 
 const Footer = () => {
   return (
@@ -41,12 +41,26 @@ const Footer = () => {
             </div>
 
             <div>
-              <h4 className="font-semibold mb-4">Our Values</h4>
-              <ul className="space-y-2 text-sm text-white/80">
-                <li>Integrity</li>
-                <li>Respect</li>
-                <li>Transparency</li>
-                <li>Compassion</li>
+              <h4 className="font-semibold mb-4">Contact Us</h4>
+              <ul className="space-y-3 text-sm text-white/80">
+                <li className="flex items-start gap-2">
+                  <Mail className="w-4 h-4 mt-0.5 flex-shrink-0" />
+                  <a href="mailto:lenityheartsinternational@gmail.com" className="hover:text-white transition-colors break-all">
+                    lenityheartsinternational@gmail.com
+                  </a>
+                </li>
+                <li className="flex items-center gap-2">
+                  <Phone className="w-4 h-4 flex-shrink-0" />
+                  <a href="tel:+256784686120" className="hover:text-white transition-colors">
+                    +256 784 686 120
+                  </a>
+                </li>
+                <li className="flex items-center gap-2">
+                  <Phone className="w-4 h-4 flex-shrink-0" />
+                  <a href="tel:+256759489853" className="hover:text-white transition-colors">
+                    +256 759 489 853
+                  </a>
+                </li>
               </ul>
             </div>
           </div>
