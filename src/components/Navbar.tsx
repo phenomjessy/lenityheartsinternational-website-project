@@ -51,6 +51,14 @@ const Navbar = () => {
             >
               Team
             </Link>
+            <Link
+              to="/blog"
+              className={`text-foreground hover:text-primary transition-colors ${
+                location.pathname === "/blog" || location.pathname.startsWith("/blog/") ? "text-primary font-semibold" : ""
+              }`}
+            >
+              Blog
+            </Link>
             <Button className="bg-accent hover:bg-accent/90" asChild>
               <Link to="/get-involved">Get Involved</Link>
             </Button>
@@ -95,6 +103,13 @@ const Navbar = () => {
               className="block w-full text-left text-foreground hover:text-primary transition-colors py-2"
             >
               Team
+            </Link>
+            <Link
+              to="/blog"
+              onClick={() => setIsOpen(false)}
+              className="block w-full text-left text-foreground hover:text-primary transition-colors py-2"
+            >
+              Blog
             </Link>
             <Button
               onClick={() => setIsOpen(false)}
