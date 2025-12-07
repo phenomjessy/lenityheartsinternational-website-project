@@ -3,7 +3,7 @@ import Footer from "@/components/Footer";
 import { Card, CardContent } from "@/components/ui/card";
 import { Leaf, Heart, Target, Users, BookOpen, TreePine } from "lucide-react";
 import treePlanting from "@/assets/tree-planting.jpg";
-import education from "@/assets/education.jpg";
+import mhasiGirls from "@/assets/mhasi-girls.jpg";
 
 const ProgramsPage = () => {
   const heiFeatures = [
@@ -168,8 +168,8 @@ const ProgramsPage = () => {
               </div>
               <div>
                 <img
-                  src={education}
-                  alt="Menstrual Health Initiative"
+                  src={mhasiGirls}
+                  alt="Girls receiving sanitary pads through Menstrual Health Initiative"
                   className="rounded-lg shadow-2xl w-full h-[500px] object-cover"
                 />
               </div>
