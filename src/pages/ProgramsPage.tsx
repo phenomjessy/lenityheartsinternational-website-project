@@ -2,7 +2,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { Card, CardContent } from "@/components/ui/card";
 import { Leaf, Heart, Target, Users, BookOpen, TreePine } from "lucide-react";
-import treePlanting from "@/assets/tree-planting.jpg";
+import treePlantingChildren from "@/assets/tree-planting-children.jpg";
 import mhasiGirls from "@/assets/mhasi-girls.jpg";
 
 const ProgramsPage = () => {
@@ -73,8 +73,8 @@ const ProgramsPage = () => {
             <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
               <div className="order-2 md:order-1">
                 <img
-                  src={treePlanting}
-                  alt="Hearts for the Earth Initiative"
+                  src={treePlantingChildren}
+                  alt="Children planting trees through Hearts for the Earth Initiative"
                   className="rounded-lg shadow-2xl w-full h-[500px] object-cover"
                 />
               </div>
