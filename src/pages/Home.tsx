@@ -4,7 +4,7 @@ import { BookOpen, Leaf, Users, ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import Navbar from "@/components/Navbar";
 import heroImage from "@/assets/hero-image.jpg";
-import treePlanting from "@/assets/tree-planting.jpg";
+import heiTreePlanting from "@/assets/hei-tree-planting.jpg";
 
 const Home = () => {
   const focusAreas = [
@@ -161,8 +161,8 @@ const Home = () => {
               
               <div className="relative">
                 <img
-                  src={treePlanting}
-                  alt="Tree planting initiative"
+                  src={heiTreePlanting}
+                  alt="Hearts for the Earth Initiative - children planting trees"
                   className="rounded-lg shadow-2xl w-full h-[400px] object-cover"
                 />
               </div>
