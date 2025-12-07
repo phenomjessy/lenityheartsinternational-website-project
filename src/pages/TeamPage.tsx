@@ -126,8 +126,8 @@ const TeamPage = () => {
                 Interested in working with us?
               </p>
               <p className="text-lg">
-                <a href="mailto:careers@lenityhearts.org" className="text-primary hover:underline font-semibold">
-                  careers@lenityhearts.org
+                <a href="mailto:lenityheartsinternational@gmail.com" className="text-primary hover:underline font-semibold">
+                  lenityheartsinternational@gmail.com
                 </a>
               </p>
             </div>
