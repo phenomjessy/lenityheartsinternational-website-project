@@ -216,7 +216,7 @@ const Home = () => {
             <strong>Lenity Hearts International</strong> • Kampala, Uganda
           </p>
           <p className="text-white/80 mb-4">
-            info@lenityhearts.org | +256 XXX XXX XXX
+            lenityheartsinternational@gmail.com | +256 784 686 120
           </p>
           <div className="flex justify-center gap-4 mb-4">
             {/* Add social links here */}
