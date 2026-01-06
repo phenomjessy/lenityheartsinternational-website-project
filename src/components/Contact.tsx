@@ -4,10 +4,10 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { useToast } from "@/hooks/use-toast";
+import FormSuccessAnimation from "@/components/FormSuccessAnimation";
 
 const Contact = () => {
-  const { toast } = useToast();
+  const [isSubmitted, setIsSubmitted] = useState(false);
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -31,12 +31,12 @@ const Contact = () => {
     const mailtoLink = `mailto:lenityheartsinternational@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     window.open(mailtoLink, '_blank');
     
-    toast({
-      title: "Email client opened!",
-      description: "Please send the email from your mail app to complete your message.",
-    });
-    
+    setIsSubmitted(true);
+  };
+
+  const handleReset = () => {
     setFormData({ name: "", email: "", subject: "", message: "" });
+    setIsSubmitted(false);
   };
 
   return (
@@ -120,73 +120,77 @@ const Contact = () => {
 
             <Card className="border-border shadow-lg">
               <CardContent className="p-8">
-                <form onSubmit={handleSubmit} className="space-y-6">
-                  <div>
-                    <label htmlFor="name" className="block text-sm font-medium mb-2">
-                      Your Name
-                    </label>
-                    <Input
-                      id="name"
-                      placeholder="John Doe"
-                      required
-                      className="w-full"
-                      value={formData.name}
-                      onChange={handleChange}
-                    />
-                  </div>
+                {isSubmitted ? (
+                  <FormSuccessAnimation onReset={handleReset} accentColor="primary" />
+                ) : (
+                  <form onSubmit={handleSubmit} className="space-y-6">
+                    <div>
+                      <label htmlFor="name" className="block text-sm font-medium mb-2">
+                        Your Name
+                      </label>
+                      <Input
+                        id="name"
+                        placeholder="John Doe"
+                        required
+                        className="w-full"
+                        value={formData.name}
+                        onChange={handleChange}
+                      />
+                    </div>
 
-                  <div>
-                    <label htmlFor="email" className="block text-sm font-medium mb-2">
-                      Email Address
-                    </label>
-                    <Input
-                      id="email"
-                      type="email"
-                      placeholder="john@example.com"
-                      required
-                      className="w-full"
-                      value={formData.email}
-                      onChange={handleChange}
-                    />
-                  </div>
+                    <div>
+                      <label htmlFor="email" className="block text-sm font-medium mb-2">
+                        Email Address
+                      </label>
+                      <Input
+                        id="email"
+                        type="email"
+                        placeholder="john@example.com"
+                        required
+                        className="w-full"
+                        value={formData.email}
+                        onChange={handleChange}
+                      />
+                    </div>
 
-                  <div>
-                    <label htmlFor="subject" className="block text-sm font-medium mb-2">
-                      Subject
-                    </label>
-                    <Input
-                      id="subject"
-                      placeholder="How can we help?"
-                      required
-                      className="w-full"
-                      value={formData.subject}
-                      onChange={handleChange}
-                    />
-                  </div>
+                    <div>
+                      <label htmlFor="subject" className="block text-sm font-medium mb-2">
+                        Subject
+                      </label>
+                      <Input
+                        id="subject"
+                        placeholder="How can we help?"
+                        required
+                        className="w-full"
+                        value={formData.subject}
+                        onChange={handleChange}
+                      />
+                    </div>
 
-                  <div>
-                    <label htmlFor="message" className="block text-sm font-medium mb-2">
-                      Message
-                    </label>
-                    <Textarea
-                      id="message"
-                      placeholder="Tell us more about your interest..."
-                      rows={5}
-                      required
-                      className="w-full resize-none"
-                      value={formData.message}
-                      onChange={handleChange}
-                    />
-                  </div>
+                    <div>
+                      <label htmlFor="message" className="block text-sm font-medium mb-2">
+                        Message
+                      </label>
+                      <Textarea
+                        id="message"
+                        placeholder="Tell us more about your interest..."
+                        rows={5}
+                        required
+                        className="w-full resize-none"
+                        value={formData.message}
+                        onChange={handleChange}
+                      />
+                    </div>
 
-                  <Button
-                    type="submit"
-                    className="w-full bg-primary hover:bg-primary/90"
-                    size="lg"
-                  >
-                    Send Message
-                  </Button>
-                </form>
+                    <Button
+                      type="submit"
+                      className="w-full bg-primary hover:bg-primary/90"
+                      size="lg"
+                    >
+                      Send Message
+                    </Button>
+                  </form>
+                )}
               </CardContent>
             </Card>
           </div>
