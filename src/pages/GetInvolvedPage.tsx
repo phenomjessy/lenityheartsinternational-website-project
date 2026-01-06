@@ -108,9 +108,15 @@ const GetInvolvedPage = () => {
                     Bring our transformative programs to your school community.
                   </p>
                   <div className="space-y-4">
-                    <Button className="w-full bg-primary hover:bg-primary/90" size="lg">
-                      <School className="mr-2 w-5 h-5" />
-                      Request Partnership Info
+                    <Button 
+                      className="w-full bg-primary hover:bg-primary/90" 
+                      size="lg"
+                      asChild
+                    >
+                      <a href="mailto:lenityheartsinternational@gmail.com?subject=School%20Partnership%20Inquiry&body=Hello%20Lenity%20Hearts%20International%2C%0A%0AI%20am%20interested%20in%20learning%20more%20about%20partnering%20with%20your%20organization.%0A%0ASchool%20Name%3A%20%0ALocation%3A%20%0AContact%20Person%3A%20%0A%0APlease%20share%20more%20information%20about%20your%20school%20partnership%20programs.%0A%0AThank%20you!">
+                        <School className="mr-2 w-5 h-5" />
+                        Request Partnership Info
+                      </a>
                     </Button>
                     <div className="text-sm text-center text-muted-foreground space-y-1">
                       <p>Or contact us:</p>
