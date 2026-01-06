@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { Mail, MapPin, Phone } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -7,13 +8,35 @@ import { useToast } from "@/hooks/use-toast";
 
 const Contact = () => {
   const { toast } = useToast();
+  const [formData, setFormData] = useState({
+    name: "",
+    email: "",
+    subject: "",
+    message: ""
+  });
+
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+    setFormData(prev => ({
+      ...prev,
+      [e.target.id]: e.target.value
+    }));
+  };
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    
+    const { name, email, subject, message } = formData;
+    const body = `Hello Lenity Hearts International,\n\nMy name is ${name} and my email is ${email}.\n\n${message}\n\nBest regards,\n${name}`;
+    
+    const mailtoLink = `mailto:lenityheartsinternational@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    window.open(mailtoLink, '_blank');
+    
     toast({
-      title: "Message sent!",
-      description: "We'll get back to you as soon as possible.",
+      title: "Email client opened!",
+      description: "Please send the email from your mail app to complete your message.",
     });
+    
+    setFormData({ name: "", email: "", subject: "", message: "" });
   };
 
   return (
@@ -107,6 +130,8 @@ const Contact = () => {
                       placeholder="John Doe"
                       required
                       className="w-full"
+                      value={formData.name}
+                      onChange={handleChange}
                     />
                   </div>
 
@@ -120,6 +145,8 @@ const Contact = () => {
                       placeholder="john@example.com"
                       required
                       className="w-full"
+                      value={formData.email}
+                      onChange={handleChange}
                     />
                   </div>
 
@@ -132,6 +159,8 @@ const Contact = () => {
                       placeholder="How can we help?"
                       required
                       className="w-full"
+                      value={formData.subject}
+                      onChange={handleChange}
                     />
                   </div>
 
@@ -145,6 +174,8 @@ const Contact = () => {
                       rows={5}
                       required
                       className="w-full resize-none"
+                      value={formData.message}
+                      onChange={handleChange}
                     />
                   </div>
 
