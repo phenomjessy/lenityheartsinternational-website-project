@@ -67,9 +67,15 @@ const GetInvolvedPage = () => {
                     Fill out our volunteer interest form and we'll get in touch with upcoming opportunities.
                   </p>
                   <div className="space-y-4">
-                    <Button className="w-full bg-secondary hover:bg-secondary/90" size="lg">
-                      <Mail className="mr-2 w-5 h-5" />
-                      Express Interest
+                    <Button 
+                      className="w-full bg-secondary hover:bg-secondary/90" 
+                      size="lg"
+                      asChild
+                    >
+                      <a href="https://forms.gle/AoCMkNr7xcnEngNb9" target="_blank" rel="noopener noreferrer">
+                        <Mail className="mr-2 w-5 h-5" />
+                        Express Interest
+                      </a>
                     </Button>
                     <div className="text-sm text-center text-muted-foreground space-y-1">
                       <p>Or contact us:</p>
