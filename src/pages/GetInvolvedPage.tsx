@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import DonationForm from "@/components/DonationForm";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Heart, Users, School, HandHeart, Mail, Phone } from "lucide-react";
@@ -224,30 +225,25 @@ const GetInvolvedPage = () => {
                 <CardContent className="p-8">
                   <h3 className="text-2xl font-bold mb-6 text-accent">Make a Donation</h3>
                   <p className="text-foreground/80 mb-6">
-                    Your generosity fuels our mission. Get in touch to learn about donation options.
+                    Fill out the form below and we'll guide you through the donation process.
                   </p>
-                  <div className="space-y-4">
-                    <Button className="w-full bg-accent hover:bg-accent/90" size="lg">
-                      <Heart className="mr-2 w-5 h-5" />
-                      Donate Now
-                    </Button>
-                    <div className="text-center space-y-2">
-                      <p className="text-sm text-muted-foreground">Contact us for donation information:</p>
-                      <p className="text-sm font-medium">
-                        <a href="mailto:lenityheartsinternational@gmail.com" className="hover:text-accent transition-colors">
-                          lenityheartsinternational@gmail.com
-                        </a>
-                      </p>
-                      <p className="text-sm font-medium">
-                        <a href="tel:+256784686120" className="hover:text-accent transition-colors">
-                          +256 784 686 120
-                        </a>
-                        {" / "}
-                        <a href="tel:+256759489853" className="hover:text-accent transition-colors">
-                          +256 759 489 853
-                        </a>
-                      </p>
-                    </div>
+                  <DonationForm />
+                  <div className="text-center space-y-2 mt-6 pt-4 border-t border-accent/10">
+                    <p className="text-sm text-muted-foreground">Or contact us directly:</p>
+                    <p className="text-sm font-medium">
+                      <a href="mailto:lenityheartsinternational@gmail.com" className="hover:text-accent transition-colors">
+                        lenityheartsinternational@gmail.com
+                      </a>
+                    </p>
+                    <p className="text-sm font-medium">
+                      <a href="tel:+256784686120" className="hover:text-accent transition-colors">
+                        +256 784 686 120
+                      </a>
+                      {" / "}
+                      <a href="tel:+256759489853" className="hover:text-accent transition-colors">
+                        +256 759 489 853
+                      </a>
+                    </p>
                   </div>
                 </CardContent>
               </Card>
