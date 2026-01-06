@@ -3,7 +3,7 @@ import { Heart } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { useToast } from "@/hooks/use-toast";
+import FormSuccessAnimation from "@/components/FormSuccessAnimation";
 import {
   Select,
   SelectContent,
@@ -13,7 +13,7 @@ import {
 } from "@/components/ui/select";
 
 const DonationForm = () => {
-  const { toast } = useToast();
+  const [isSubmitted, setIsSubmitted] = useState(false);
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -60,13 +60,17 @@ ${name}`;
     const mailtoLink = `mailto:lenityheartsinternational@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     window.open(mailtoLink, '_blank');
     
-    toast({
-      title: "Email client opened!",
-      description: "Please send the email from your mail app to complete your donation inquiry.",
-    });
-    
-    setFormData({ name: "", email: "", donationType: "", amount: "", message: "" });
+    setIsSubmitted(true);
   };
+
+  const handleReset = () => {
+    setFormData({ name: "", email: "", donationType: "", amount: "", message: "" });
+    setIsSubmitted(false);
+  };
+
+  if (isSubmitted) {
+    return <FormSuccessAnimation onReset={handleReset} accentColor="accent" />;
+  }
 
   return (
     <form onSubmit={handleSubmit} className="space-y-4">
