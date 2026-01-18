@@ -2,9 +2,22 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Link } from "react-router-dom";
-import { Calendar, User } from "lucide-react";
+import { Calendar, User, Play, ExternalLink, Image } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog";
+import { useState } from "react";
+
+// Import gallery images
+import heiTreePlanting from "@/assets/hei-tree-planting.jpg";
+import treePlantingChildren from "@/assets/tree-planting-children.jpg";
+import treePlanting from "@/assets/tree-planting.jpg";
+import mhasiGirls from "@/assets/mhasi-girls.jpg";
+import community from "@/assets/community.jpg";
+import education from "@/assets/education.jpg";
 
 const MediaPage = () => {
+  const [selectedImage, setSelectedImage] = useState<string | null>(null);
+
   const articles = [
     {
       id: 2,
@@ -25,6 +38,24 @@ const MediaPage = () => {
     }
   ];
 
+  const galleryImages = [
+    { src: heiTreePlanting, alt: "Hearts for the Earth Initiative - Tree Planting", caption: "HEI Tree Planting Campaign" },
+    { src: treePlantingChildren, alt: "Children participating in tree planting", caption: "Youth Environmental Education" },
+    { src: treePlanting, alt: "Community tree planting event", caption: "Community Tree Planting" },
+    { src: mhasiGirls, alt: "MHASI program beneficiaries", caption: "MHASI Program" },
+    { src: community, alt: "Community engagement activities", caption: "Community Engagement" },
+    { src: education, alt: "Educational programs", caption: "Education Initiatives" },
+  ];
+
+  const youtubeVideos = [
+    {
+      id: "1",
+      title: "Lenity Hearts International - Our Mission",
+      videoId: "YOUR_VIDEO_ID_1", // Replace with actual video IDs
+      thumbnail: "https://img.youtube.com/vi/YOUR_VIDEO_ID_1/maxresdefault.jpg"
+    },
+  ];
+
   return (
     <div className="min-h-screen flex flex-col">
       <Navbar />
@@ -41,9 +72,105 @@ const MediaPage = () => {
           </div>
         </section>
 
-        {/* Articles Grid */}
+        {/* Photo Gallery Section */}
+        <section className="py-16 bg-muted/30">
+          <div className="container mx-auto px-4">
+            <div className="text-center mb-12">
+              <div className="inline-flex items-center gap-2 mb-4">
+                <Image className="h-6 w-6 text-primary" />
+                <span className="text-sm font-medium text-primary uppercase tracking-wider">Gallery</span>
+              </div>
+              <h2 className="text-3xl md:text-4xl font-bold mb-4">Photo Gallery</h2>
+              <p className="text-muted-foreground max-w-2xl mx-auto">
+                Capturing moments of impact from our programs and community activities
+              </p>
+            </div>
+            
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+              {galleryImages.map((image, index) => (
+                <Dialog key={index}>
+                  <DialogTrigger asChild>
+                    <div 
+                      className="relative group cursor-pointer overflow-hidden rounded-lg aspect-square"
+                      onClick={() => setSelectedImage(image.src)}
+                    >
+                      <img 
+                        src={image.src} 
+                        alt={image.alt}
+                        className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
+                      />
+                      <div className="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-colors duration-300 flex items-end">
+                        <p className="text-white p-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300 font-medium">
+                          {image.caption}
+                        </p>
+                      </div>
+                    </div>
+                  </DialogTrigger>
+                  <DialogContent className="max-w-4xl p-0 overflow-hidden">
+                    <img 
+                      src={image.src} 
+                      alt={image.alt}
+                      className="w-full h-auto"
+                    />
+                    <p className="p-4 text-center font-medium">{image.caption}</p>
+                  </DialogContent>
+                </Dialog>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* YouTube Videos Section */}
         <section className="py-16">
           <div className="container mx-auto px-4">
+            <div className="text-center mb-12">
+              <div className="inline-flex items-center gap-2 mb-4">
+                <Play className="h-6 w-6 text-primary" />
+                <span className="text-sm font-medium text-primary uppercase tracking-wider">Videos</span>
+              </div>
+              <h2 className="text-3xl md:text-4xl font-bold mb-4">Watch Our Story</h2>
+              <p className="text-muted-foreground max-w-2xl mx-auto mb-6">
+                Follow our journey and see the impact of our programs through video
+              </p>
+              <Button asChild variant="outline" className="gap-2">
+                <a 
+                  href="https://www.youtube.com/@lenityhearts" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                >
+                  <ExternalLink className="h-4 w-4" />
+                  Visit Our YouTube Channel
+                </a>
+              </Button>
+            </div>
+
+            {/* YouTube Channel Embed */}
+            <div className="max-w-4xl mx-auto">
+              <div className="aspect-video rounded-lg overflow-hidden shadow-lg">
+                <iframe
+                  src="https://www.youtube.com/embed?listType=user_uploads&list=lenityhearts"
+                  title="Lenity Hearts International YouTube Channel"
+                  className="w-full h-full"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                />
+              </div>
+              <p className="text-center text-muted-foreground mt-4">
+                Subscribe to our channel for the latest updates and stories from our community
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* Articles Grid */}
+        <section className="py-16 bg-muted/30">
+          <div className="container mx-auto px-4">
+            <div className="text-center mb-12">
+              <h2 className="text-3xl md:text-4xl font-bold mb-4">Articles & Updates</h2>
+              <p className="text-muted-foreground max-w-2xl mx-auto">
+                Read the latest news and stories from our organization
+              </p>
+            </div>
             <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
               {articles.map((article) => (
                 <Card key={article.id} className="hover:shadow-lg transition-shadow">
