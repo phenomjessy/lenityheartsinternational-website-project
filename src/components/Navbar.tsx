@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
+import { ThemeToggle } from "./ThemeToggle";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -59,6 +60,7 @@ const Navbar = () => {
             >
               Media
             </Link>
+            <ThemeToggle />
             <Button className="bg-accent hover:bg-accent/90" asChild>
               <Link to="/get-involved">Get Involved</Link>
             </Button>
@@ -111,13 +113,16 @@ const Navbar = () => {
             >
               Media
             </Link>
-            <Button
-              onClick={() => setIsOpen(false)}
-              className="w-full bg-accent hover:bg-accent/90"
-              asChild
-            >
-              <Link to="/get-involved">Get Involved</Link>
-            </Button>
+            <div className="flex items-center gap-4">
+              <ThemeToggle />
+              <Button
+                onClick={() => setIsOpen(false)}
+                className="flex-1 bg-accent hover:bg-accent/90"
+                asChild
+              >
+                <Link to="/get-involved">Get Involved</Link>
+              </Button>
+            </div>
           </div>
         )}
       </div>
