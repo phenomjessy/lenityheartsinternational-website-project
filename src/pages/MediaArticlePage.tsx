@@ -4,7 +4,7 @@ import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Calendar, User, ArrowLeft } from "lucide-react";
 
-const BlogArticlePage = () => {
+const MediaArticlePage = () => {
   const { slug } = useParams();
 
   // This would typically come from a CMS or database
@@ -88,7 +88,7 @@ const BlogArticlePage = () => {
           <div className="text-center">
             <h1 className="text-4xl font-bold mb-4">Article Not Found</h1>
             <Button asChild>
-              <Link to="/blog">Back to Articles</Link>
+              <Link to="/media">Back to Media</Link>
             </Button>
           </div>
         </main>
@@ -104,9 +104,9 @@ const BlogArticlePage = () => {
         <article className="py-16">
           <div className="container mx-auto px-4 max-w-4xl">
             <Button variant="ghost" asChild className="mb-8">
-              <Link to="/blog">
+              <Link to="/media">
                 <ArrowLeft className="mr-2 h-4 w-4" />
-                Back to Articles
+                Back to Media
               </Link>
             </Button>
 
@@ -142,4 +142,4 @@ const BlogArticlePage = () => {
   );
 };
 
-export default BlogArticlePage;
+export default MediaArticlePage;

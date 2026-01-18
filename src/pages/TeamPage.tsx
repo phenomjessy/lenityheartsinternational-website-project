@@ -111,19 +111,27 @@ const TeamPage = () => {
         </div>
       </section>
 
-      {/* Join Our Team */}
+      {/* Become a Member */}
       <section className="py-20 bg-muted/30">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <h2 className="text-4xl font-bold text-primary mb-6">Join Our Team</h2>
+            <h2 className="text-4xl font-bold text-primary mb-6">Become a Member</h2>
             <p className="text-lg text-foreground/80 mb-8 leading-relaxed">
-              We're always looking for passionate individuals who share our vision. Whether as 
-              volunteers, interns, or staff members, there are many ways to contribute your skills 
-              and expertise to our mission.
+              Join Lenity Hearts International as a member and be part of a community dedicated 
+              to empowering lives through education, environmental conservation, and sustainable development. 
+              Together, we can create lasting change.
             </p>
-            <div className="space-y-2">
+            <a
+              href="https://forms.gle/iYtmfEG7q2q3J7M28"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-4 rounded-lg transition-colors text-lg"
+            >
+              Apply for Membership
+            </a>
+            <div className="mt-8 space-y-2">
               <p className="text-foreground/70">
-                Interested in working with us?
+                Have questions? Contact us at:
               </p>
               <p className="text-lg">
                 <a href="mailto:lenityheartsinternational@gmail.com" className="text-primary hover:underline font-semibold">

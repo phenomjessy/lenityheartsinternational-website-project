@@ -8,8 +8,8 @@ import AboutPage from "./pages/AboutPage";
 import ProgramsPage from "./pages/ProgramsPage";
 import GetInvolvedPage from "./pages/GetInvolvedPage";
 import TeamPage from "./pages/TeamPage";
-import BlogPage from "./pages/BlogPage";
-import BlogArticlePage from "./pages/BlogArticlePage";
+import MediaPage from "./pages/MediaPage";
+import MediaArticlePage from "./pages/MediaArticlePage";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -26,8 +26,8 @@ const App = () => (
           <Route path="/programs" element={<ProgramsPage />} />
           <Route path="/get-involved" element={<GetInvolvedPage />} />
           <Route path="/team" element={<TeamPage />} />
-          <Route path="/blog" element={<BlogPage />} />
-          <Route path="/blog/:slug" element={<BlogArticlePage />} />
+          <Route path="/media" element={<MediaPage />} />
+          <Route path="/media/:slug" element={<MediaArticlePage />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>

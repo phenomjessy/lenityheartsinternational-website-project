@@ -4,7 +4,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Link } from "react-router-dom";
 import { Calendar, User } from "lucide-react";
 
-const BlogPage = () => {
+const MediaPage = () => {
   const articles = [
     {
       id: 2,
@@ -33,10 +33,10 @@ const BlogPage = () => {
         <section className="py-16 bg-gradient-to-br from-primary/10 to-secondary/10">
           <div className="container mx-auto px-4">
             <h1 className="text-4xl md:text-5xl font-bold text-center mb-4">
-              Articles & Stories
+              Media & Updates
             </h1>
             <p className="text-xl text-center text-muted-foreground max-w-2xl mx-auto">
-              Read about our journey, impact, and the communities we serve
+              Stories, updates, and media from Lenity Hearts International
             </p>
           </div>
         </section>
@@ -75,7 +75,7 @@ const BlogPage = () => {
                       </a>
                     ) : (
                       <Link 
-                        to={`/blog/${article.slug}`}
+                        to={`/media/${article.slug}`}
                         className="text-primary hover:underline font-medium"
                       >
                         Read More →
@@ -93,4 +93,4 @@ const BlogPage = () => {
   );
 };
 
-export default BlogPage;
+export default MediaPage;
