@@ -52,12 +52,12 @@ const Navbar = () => {
               Team
             </Link>
             <Link
-              to="/blog"
+              to="/media"
               className={`text-foreground hover:text-primary transition-colors ${
-                location.pathname === "/blog" || location.pathname.startsWith("/blog/") ? "text-primary font-semibold" : ""
+                location.pathname === "/media" || location.pathname.startsWith("/media/") ? "text-primary font-semibold" : ""
               }`}
             >
-              Blog
+              Media
             </Link>
             <Button className="bg-accent hover:bg-accent/90" asChild>
               <Link to="/get-involved">Get Involved</Link>
@@ -105,11 +105,11 @@ const Navbar = () => {
               Team
             </Link>
             <Link
-              to="/blog"
+              to="/media"
               onClick={() => setIsOpen(false)}
               className="block w-full text-left text-foreground hover:text-primary transition-colors py-2"
             >
-              Blog
+              Media
             </Link>
             <Button
               onClick={() => setIsOpen(false)}
