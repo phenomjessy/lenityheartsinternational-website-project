@@ -13,6 +13,7 @@ import treePlantingChildren from "@/assets/tree-planting-children.jpg";
 import mhasiGirls from "@/assets/mhasi-girls.jpg";
 import jessyTreePlanting from "@/assets/jessy-tree-planting.jpg";
 import jessyAmericanCenter from "@/assets/jessy-american-center.jpg";
+import jessyKigali from "@/assets/jessy-kigali-business-show.jpg";
 
 const MediaPage = () => {
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
@@ -43,6 +44,7 @@ const MediaPage = () => {
     { src: jessyTreePlanting, alt: "Executive Director planting trees in the community", caption: "ED Community Tree Planting - HEI" },
     { src: mhasiGirls, alt: "MHASI program beneficiaries", caption: "MHASI Program" },
     { src: jessyAmericanCenter, alt: "Executive Director at youth event at American Center Kampala", caption: "Youth Event at American Center Kampala" },
+    { src: jessyKigali, alt: "Executive Director at Kigali Business Show, Kigali Convention Center, Rwanda", caption: "Kigali Business Show - Rwanda" },
   ];
 
   const youtubeVideos = [
