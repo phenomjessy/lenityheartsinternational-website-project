@@ -128,11 +128,11 @@ const ProgramsPage = () => {
                     <p className="text-foreground/70">Trees Planted</p>
                   </div>
                   <div className="text-center">
-                    <div className="text-4xl font-bold text-secondary mb-2">20+</div>
+                    <div className="text-4xl font-bold text-secondary mb-2">6+</div>
                     <p className="text-foreground/70">Schools Reached</p>
                   </div>
                   <div className="text-center">
-                    <div className="text-4xl font-bold text-secondary mb-2">5000+</div>
+                    <div className="text-4xl font-bold text-secondary mb-2">200+</div>
                     <p className="text-foreground/70">Students Impacted</p>
                   </div>
                 </div>
@@ -199,15 +199,15 @@ const ProgramsPage = () => {
                 <h3 className="text-2xl font-bold text-accent mb-6">Program Impact</h3>
                 <div className="grid sm:grid-cols-3 gap-8">
                   <div className="text-center">
-                    <div className="text-4xl font-bold text-accent mb-2">500+</div>
+                    <div className="text-4xl font-bold text-accent mb-2">35+</div>
                     <p className="text-foreground/70">Girls Supported</p>
                   </div>
                   <div className="text-center">
-                    <div className="text-4xl font-bold text-accent mb-2">95%</div>
+                    <div className="text-4xl font-bold text-accent mb-2">80%</div>
                     <p className="text-foreground/70">School Attendance Rate</p>
                   </div>
                   <div className="text-center">
-                    <div className="text-4xl font-bold text-accent mb-2">15+</div>
+                    <div className="text-4xl font-bold text-accent mb-2">10+</div>
                     <p className="text-foreground/70">Communities Reached</p>
                   </div>
                 </div>
