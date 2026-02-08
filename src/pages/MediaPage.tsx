@@ -11,6 +11,8 @@ import { useState } from "react";
 import heiTreePlanting from "@/assets/hei-tree-planting.jpg";
 import treePlantingChildren from "@/assets/tree-planting-children.jpg";
 import mhasiGirls from "@/assets/mhasi-girls.jpg";
+import jessyTreePlanting from "@/assets/jessy-tree-planting.jpg";
+import jessyAmericanCenter from "@/assets/jessy-american-center.jpg";
 
 const MediaPage = () => {
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
@@ -38,7 +40,9 @@ const MediaPage = () => {
   const galleryImages = [
     { src: heiTreePlanting, alt: "Hearts for the Earth Initiative - Tree Planting", caption: "HEI Tree Planting Campaign" },
     { src: treePlantingChildren, alt: "Children participating in tree planting", caption: "Youth Environmental Education" },
+    { src: jessyTreePlanting, alt: "Executive Director planting trees in the community", caption: "ED Community Tree Planting - HEI" },
     { src: mhasiGirls, alt: "MHASI program beneficiaries", caption: "MHASI Program" },
+    { src: jessyAmericanCenter, alt: "Executive Director at youth event at American Center Kampala", caption: "Youth Event at American Center Kampala" },
   ];
 
   const youtubeVideos = [
