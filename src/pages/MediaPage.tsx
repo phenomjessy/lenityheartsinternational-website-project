@@ -10,10 +10,7 @@ import { useState } from "react";
 // Import gallery images
 import heiTreePlanting from "@/assets/hei-tree-planting.jpg";
 import treePlantingChildren from "@/assets/tree-planting-children.jpg";
-import treePlanting from "@/assets/tree-planting.jpg";
 import mhasiGirls from "@/assets/mhasi-girls.jpg";
-import community from "@/assets/community.jpg";
-import education from "@/assets/education.jpg";
 
 const MediaPage = () => {
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
@@ -41,10 +38,7 @@ const MediaPage = () => {
   const galleryImages = [
     { src: heiTreePlanting, alt: "Hearts for the Earth Initiative - Tree Planting", caption: "HEI Tree Planting Campaign" },
     { src: treePlantingChildren, alt: "Children participating in tree planting", caption: "Youth Environmental Education" },
-    { src: treePlanting, alt: "Community tree planting event", caption: "Community Tree Planting" },
     { src: mhasiGirls, alt: "MHASI program beneficiaries", caption: "MHASI Program" },
-    { src: community, alt: "Community engagement activities", caption: "Community Engagement" },
-    { src: education, alt: "Educational programs", caption: "Education Initiatives" },
   ];
 
   const youtubeVideos = [
