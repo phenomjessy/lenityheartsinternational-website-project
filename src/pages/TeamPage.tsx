@@ -28,6 +28,12 @@ const TeamPage = () => {
       bio: "Racheal holds a Bachelor's Degree in Arts with Education from Makerere University and is a professional teacher. She is passionate about children's welfare, women empowerment, and strengthening community well-being. As the organization's Treasurer, she maintains financial accountability and ensures transparency in all resource management. She also oversees welfare and support systems during community activities. Racheal values dignity, respect, and professionalism — and she brings warmth, clarity, and structure to the work we do.",
       email: "racheal@lenityhearts.org"
     },
+    {
+      name: "Elizabeth Namugerwa",
+      role: "Co-Founder & Advisor",
+      bio: "Elizabeth is a co-founder and advisor at Lenity Hearts International, with a strong passion for community transformation, women and children empowerment, and economic development. She is known for her brilliance, determination, and hardworking nature, bringing thoughtful insight and guidance to the organization's programs and strategic direction. Through her advisory role, Elizabeth supports initiatives that promote sustainable livelihoods, social inclusion, and long-term community impact, driven by her belief in empowering people to build better futures for themselves and their communities.",
+      email: "elizabeth@lenityhearts.org"
+    },
   ];
 
   return (

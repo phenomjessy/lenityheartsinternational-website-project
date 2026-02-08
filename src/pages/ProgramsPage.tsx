@@ -124,7 +124,7 @@ const ProgramsPage = () => {
                 <h3 className="text-2xl font-bold text-secondary mb-6">Program Impact</h3>
                 <div className="grid sm:grid-cols-3 gap-8">
                   <div className="text-center">
-                    <div className="text-4xl font-bold text-secondary mb-2">1000+</div>
+                    <div className="text-4xl font-bold text-secondary mb-2">100+</div>
                     <p className="text-foreground/70">Trees Planted</p>
                   </div>
                   <div className="text-center">
