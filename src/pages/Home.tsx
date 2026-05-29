@@ -3,6 +3,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { BookOpen, Leaf, Users, ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import Navbar from "@/components/Navbar";
+import Newsletter from "@/components/Newsletter";
 import heroImage from "@/assets/hero-image.jpg";
 import heiTreePlanting from "@/assets/hei-tree-planting.jpg";
 
@@ -208,6 +209,8 @@ const Home = () => {
           </div>
         </div>
       </section>
+
+      <Newsletter />
 
       {/* Footer */}
       <footer className="bg-primary text-white py-8">
