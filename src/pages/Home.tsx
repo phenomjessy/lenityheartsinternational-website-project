@@ -35,6 +35,7 @@ const Home = () => {
 
   return (
     <div className="min-h-screen">
+      <SEO title="Lenity Hearts International - We Rise By Lifting Others" description="Youth-led NGO in Uganda empowering communities through education, environmental sustainability, and collaborative solutions across Africa." path="/" />
       <Navbar />
       {/* Hero Section */}
       <section className="relative h-[90vh] flex items-center justify-center overflow-hidden">
