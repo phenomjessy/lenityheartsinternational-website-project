@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import SEO from "@/components/SEO";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Link } from "react-router-dom";
 import { Calendar, User, Play, ExternalLink, Image } from "lucide-react";
@@ -58,6 +59,7 @@ const MediaPage = () => {
 
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO title="Media & Stories - Lenity Hearts International" description="Articles, photo gallery, and news coverage of Lenity Hearts International's work empowering communities in Uganda." path="/media" />
       <Navbar />
       <main className="flex-grow pt-20">
         {/* Hero Section */}

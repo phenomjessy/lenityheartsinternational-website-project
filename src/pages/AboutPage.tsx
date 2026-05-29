@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import SEO from "@/components/SEO";
 import { Card, CardContent } from "@/components/ui/card";
 import { Heart, Target, Eye, Sparkles, CheckCircle2 } from "lucide-react";
 
@@ -37,6 +38,7 @@ const AboutPage = () => {
 
   return (
     <div className="min-h-screen">
+      <SEO title="About Us - Lenity Hearts International" description="Learn about Lenity Hearts International, a youth-led NGO in Kampala, Uganda empowering communities through education, environment, and equity." path="/about" />
       <Navbar />
       
       {/* Hero Section */}

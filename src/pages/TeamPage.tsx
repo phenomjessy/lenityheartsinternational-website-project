@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import SEO from "@/components/SEO";
 import { Card, CardContent } from "@/components/ui/card";
 import { Mail, Linkedin } from "lucide-react";
 import jessyPhoto from "@/assets/jessy.jpg";
@@ -38,6 +39,7 @@ const TeamPage = () => {
 
   return (
     <div className="min-h-screen">
+      <SEO title="Our Team - Lenity Hearts International" description="Meet the co-founders and leadership of Lenity Hearts International driving community transformation across Uganda." path="/team" />
       <Navbar />
       
       {/* Hero Section */}
