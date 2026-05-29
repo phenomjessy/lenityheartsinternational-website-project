@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import SEO from "@/components/SEO";
 import DonationForm from "@/components/DonationForm";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -8,6 +9,7 @@ import { Heart, Users, School, HandHeart, Mail, Phone } from "lucide-react";
 const GetInvolvedPage = () => {
   return (
     <div className="min-h-screen">
+      <SEO title="Get Involved - Lenity Hearts International" description="Volunteer, partner, or donate to support Lenity Hearts International's mission to empower communities across Uganda." path="/get-involved" />
       <Navbar />
       
       {/* Hero Section */}
