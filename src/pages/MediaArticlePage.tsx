@@ -1,6 +1,7 @@
 import { useParams, Link } from "react-router-dom";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import SEO from "@/components/SEO";
 import { Button } from "@/components/ui/button";
 import { Calendar, User, ArrowLeft } from "lucide-react";
 
@@ -99,6 +100,7 @@ const MediaArticlePage = () => {
 
   return (
     <div className="min-h-screen flex flex-col">
+      <SEO title={`${article.title} - Lenity Hearts International`} description={`${article.title} by ${article.author}. Read more on Lenity Hearts International.`.slice(0, 160)} path={`/media/${slug}`} type="article" />
       <Navbar />
       <main className="flex-grow pt-20">
         <article className="py-16">
