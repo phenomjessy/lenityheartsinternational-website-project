@@ -1,0 +1,18 @@
+# Lenity Hearts International
+
+> Youth-led, community-driven NGO based in Kampala, Uganda. We empower communities through education, environmental sustainability, and women & children empowerment. Motto: "We rise by lifting others."
+
+## Pages
+
+- [Home](/): Overview of Lenity Hearts International, our mission, and focus areas.
+- [About](/about): Our story, mission, vision, and values.
+- [Programs](/programs): Our initiatives including Hearts for the Earth Initiative (HEI), education support, and menstrual health.
+- [Team](/team): Co-founders and leadership team.
+- [Media](/media): Articles, photo gallery, and news coverage.
+- [Get Involved](/get-involved): Volunteer, partner, or donate to support our work.
+
+## Contact
+
+- Email: lenityheartsinternational@gmail.com
+- Phone: +256 784 686 120 / +256 759 489 853
+- Location: Kampala, Uganda
