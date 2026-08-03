@@ -51,6 +51,12 @@ All colors MUST be HSL.
     --accent: 15 85% 60%;
     --accent-foreground: 0 0% 100%;
 
+    /* MHASI campaign purple */
+    --mhasi: 268 55% 48%;
+    --mhasi-foreground: 0 0% 100%;
+    --mhasi-soft: 268 60% 96%;
+
+
     --muted: 215 20% 95%;
     --muted-foreground: 215 15% 45%;
 
