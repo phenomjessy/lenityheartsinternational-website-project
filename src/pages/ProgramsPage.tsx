@@ -3,11 +3,11 @@ import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Link } from "react-router-dom";
 
 import { Leaf, Heart, Target, Users, BookOpen, TreePine } from "lucide-react";
 import treePlantingChildren from "@/assets/tree-planting-children.jpg";
 import mhasiGirls from "@/assets/mhasi-girls.jpg";
+import MhasiUpdates from "@/components/MhasiUpdates";
 
 const ProgramsPage = () => {
   const heiFeatures = [
@@ -171,7 +171,7 @@ const ProgramsPage = () => {
                   to break stigmas and promote proper menstrual hygiene management.
                 </p>
                 <Button asChild className="bg-mhasi text-mhasi-foreground hover:bg-mhasi/90">
-                  <Link to="/mhasi-updates">View MHASI 2026 Updates</Link>
+                  <a href="#mhasi-updates">View MHASI 2026 Updates</a>
                 </Button>
 
               </div>
@@ -222,6 +222,9 @@ const ProgramsPage = () => {
                 </div>
               </CardContent>
             </Card>
+
+            {/* MHASI 2026 Project Updates */}
+            <MhasiUpdates />
           </div>
         </div>
       </section>
