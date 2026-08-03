@@ -2,6 +2,9 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
 import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { Link } from "react-router-dom";
+
 import { Leaf, Heart, Target, Users, BookOpen, TreePine } from "lucide-react";
 import treePlantingChildren from "@/assets/tree-planting-children.jpg";
 import mhasiGirls from "@/assets/mhasi-girls.jpg";
@@ -167,6 +170,10 @@ const ProgramsPage = () => {
                   their educational journey. We combine product distribution with health education 
                   to break stigmas and promote proper menstrual hygiene management.
                 </p>
+                <Button asChild className="bg-mhasi text-mhasi-foreground hover:bg-mhasi/90">
+                  <Link to="/mhasi-updates">View MHASI 2026 Updates</Link>
+                </Button>
+
               </div>
               <div>
                 <img

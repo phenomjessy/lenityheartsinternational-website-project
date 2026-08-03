@@ -39,6 +39,12 @@ export default {
           DEFAULT: "hsl(var(--accent))",
           foreground: "hsl(var(--accent-foreground))",
         },
+        mhasi: {
+          DEFAULT: "hsl(var(--mhasi))",
+          foreground: "hsl(var(--mhasi-foreground))",
+          soft: "hsl(var(--mhasi-soft))",
+        },
+
         popover: {
           DEFAULT: "hsl(var(--popover))",
           foreground: "hsl(var(--popover-foreground))",
