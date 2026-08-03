@@ -33,6 +33,9 @@ const App = () => (
             <Route path="/team" element={<TeamPage />} />
             <Route path="/media" element={<MediaPage />} />
             <Route path="/media/:slug" element={<MediaArticlePage />} />
+            <Route path="/mhasi-updates" element={<MhasiUpdatesPage />} />
+            <Route path="/mhasi-updates/mhasi-2026-official-launch" element={<MhasiLaunchUpdatePage />} />
+
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
           </Routes>
