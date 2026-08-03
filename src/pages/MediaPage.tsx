@@ -214,7 +214,7 @@ const MediaPage = () => {
                       </a>
                     ) : (
                       <Link 
-                        to={`/media/${article.slug}`}
+                        to={article.slug.startsWith("mhasi-updates/") ? `/${article.slug}` : `/media/${article.slug}`}
                         className="text-primary hover:underline font-medium"
                       >
                         Read More →
