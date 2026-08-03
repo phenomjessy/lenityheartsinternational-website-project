@@ -8,6 +8,7 @@ import { Link } from "react-router-dom";
 import { Leaf, Heart, Target, Users, BookOpen, TreePine } from "lucide-react";
 import treePlantingChildren from "@/assets/tree-planting-children.jpg";
 import mhasiGirls from "@/assets/mhasi-girls.jpg";
+import MhasiUpdates from "@/components/MhasiUpdates";
 
 const ProgramsPage = () => {
   const heiFeatures = [
