@@ -11,6 +11,9 @@ import GetInvolvedPage from "./pages/GetInvolvedPage";
 import TeamPage from "./pages/TeamPage";
 import MediaPage from "./pages/MediaPage";
 import MediaArticlePage from "./pages/MediaArticlePage";
+import MhasiUpdatesPage from "./pages/MhasiUpdatesPage";
+import MhasiLaunchUpdatePage from "./pages/MhasiLaunchUpdatePage";
+
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
