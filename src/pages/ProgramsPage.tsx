@@ -3,7 +3,6 @@ import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Link } from "react-router-dom";
 
 import { Leaf, Heart, Target, Users, BookOpen, TreePine } from "lucide-react";
 import treePlantingChildren from "@/assets/tree-planting-children.jpg";
