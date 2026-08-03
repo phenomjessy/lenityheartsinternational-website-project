@@ -21,6 +21,16 @@ const MediaPage = () => {
 
   const articles = [
     {
+      id: 3,
+      title: "MHASI 2026 Official Launch",
+      excerpt:
+        "Lenity Hearts International officially launched the Menstrual Health Awareness and Support Initiative (MHASI) 2026 through a virtual meeting held on 1 May 2026, welcoming new members, volunteers and ambassadors.",
+      author: "Lenity Hearts International",
+      date: "1 May 2026",
+      slug: "mhasi-updates/mhasi-2026-official-launch",
+    },
+    {
+
       id: 2,
       title: "Volunteer of the Month - November 2025",
       excerpt: "Meet our incredible volunteer of the month! Their dedication and passion for community service exemplifies what it means to rise by lifting others. Learn about their inspiring contributions to Lenity Hearts International.",
