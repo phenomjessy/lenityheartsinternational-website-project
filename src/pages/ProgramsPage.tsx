@@ -167,6 +167,10 @@ const ProgramsPage = () => {
                   their educational journey. We combine product distribution with health education 
                   to break stigmas and promote proper menstrual hygiene management.
                 </p>
+                <Button asChild className="bg-mhasi text-mhasi-foreground hover:bg-mhasi/90">
+                  <Link to="/mhasi-updates">View MHASI 2026 Updates</Link>
+                </Button>
+
               </div>
               <div>
                 <img
