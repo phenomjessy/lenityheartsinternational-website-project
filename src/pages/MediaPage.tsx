@@ -61,7 +61,7 @@ const MediaPage = () => {
 
   return (
     <div className="min-h-screen flex flex-col">
-      <SEO title="Media & Stories - Lenity Hearts International" description="Articles, photo gallery, and news coverage of Lenity Hearts International's work empowering communities in Uganda." path="/media" />
+      <SEO title="Community Stories & Updates - Lenity Hearts International" description="Follow stories, photos and updates from Lenity Hearts International's ongoing work with communities." path="/media" />
       <Navbar />
       <main className="flex-grow pt-20">
         {/* Hero Section */}
@@ -71,7 +71,7 @@ const MediaPage = () => {
               Media & Updates
             </h1>
             <p className="text-xl text-center text-muted-foreground max-w-2xl mx-auto">
-              Stories, updates, and media from Lenity Hearts International
+               Stories and updates from our work alongside communities
             </p>
           </div>
         </section>
