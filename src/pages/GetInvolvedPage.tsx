@@ -9,7 +9,7 @@ import { Heart, Users, School, HandHeart, Mail, Phone } from "lucide-react";
 const GetInvolvedPage = () => {
   return (
     <div className="min-h-screen">
-      <SEO title="Get Involved - Lenity Hearts International" description="Volunteer, partner, or donate to support Lenity Hearts International's mission to empower communities across Uganda." path="/get-involved" />
+      <SEO title="Get Involved - Lenity Hearts International" description="Volunteer, partner, or support Lenity Hearts International as we work alongside communities on practical, locally driven solutions." path="/get-involved" />
       <Navbar />
       
       {/* Hero Section */}
@@ -17,7 +17,7 @@ const GetInvolvedPage = () => {
         <div className="container mx-auto px-4 text-center">
           <h1 className="text-5xl md:text-6xl font-bold mb-6">Get Involved</h1>
           <p className="text-xl md:text-2xl text-white/90 max-w-3xl mx-auto">
-            Join us in creating lasting change. Your support transforms communities.
+             Work alongside us to support practical, community-led action.
           </p>
         </div>
       </section>
@@ -37,9 +37,8 @@ const GetInvolvedPage = () => {
                   <h2 className="text-4xl font-bold text-secondary">Volunteer</h2>
                 </div>
                 <p className="text-lg text-foreground/80 leading-relaxed">
-                  Join our passionate team of volunteers and make a direct impact in communities 
-                  across Africa. Whether you're a student, professional, or community advocate, 
-                  there's a place for you in our volunteer network.
+                   Join our volunteers in supporting work shaped by community needs. Whether you're a
+                   student, professional or community advocate, your time and skills can strengthen local action.
                 </p>
                 <div className="space-y-4">
                   <h3 className="text-xl font-semibold text-foreground">Volunteer Opportunities:</h3>
@@ -187,9 +186,9 @@ const GetInvolvedPage = () => {
                   <h2 className="text-4xl font-bold text-accent">Support Our Work</h2>
                 </div>
                 <p className="text-lg text-foreground/80 leading-relaxed">
-                  Your financial support enables us to expand our programs and reach more communities 
-                  in need. Every contribution, no matter the size, makes a meaningful difference in 
-                  the lives of children, youth, and families.
+                   Your financial support helps sustain practical work with children, young people, women,
+                   families and vulnerable community members. Every contribution supports responsible,
+                   community-focused action.
                 </p>
                 <div className="space-y-4">
                   <h3 className="text-xl font-semibold text-foreground">Ways to Support:</h3>

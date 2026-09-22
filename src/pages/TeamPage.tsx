@@ -39,7 +39,7 @@ const TeamPage = () => {
 
   return (
     <div className="min-h-screen">
-      <SEO title="Our Team - Lenity Hearts International" description="Meet the co-founders and leadership of Lenity Hearts International driving community transformation across Uganda." path="/team" />
+      <SEO title="Our Team - Lenity Hearts International" description="Meet the Lenity Hearts International leaders working alongside communities with compassion, accountability and locally grounded action." path="/team" />
       <Navbar />
       
       {/* Hero Section */}

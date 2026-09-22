@@ -4,152 +4,122 @@ import SEO from "@/components/SEO";
 import { Card, CardContent } from "@/components/ui/card";
 import { Heart, Target, Eye, Sparkles, CheckCircle2 } from "lucide-react";
 
+const values = [
+  { icon: Sparkles, title: "Integrity", description: "We uphold honesty and ethical standards in all we do." },
+  { icon: Target, title: "Respect", description: "We honour every individual's dignity and worth." },
+  { icon: Eye, title: "Transparency", description: "We operate with openness and accountability." },
+  { icon: Heart, title: "Compassion", description: "We act with empathy and care for all people." },
+];
+
+const objectives = [
+  "Empower young people and vulnerable community members through active participation and practical support.",
+  "Improve access to health awareness, education and skills development.",
+  "Strengthen economic opportunities through entrepreneurship, vocational skills and sustainable livelihoods.",
+  "Support sustainable agriculture and poultry development that can improve community resilience.",
+  "Work with local stakeholders to identify needs, mobilise communities and develop practical solutions.",
+];
+
 const AboutPage = () => {
-  const values = [
-    {
-      icon: Sparkles,
-      title: "Integrity",
-      description: "We uphold honesty and ethical standards in all we do"
-    },
-    {
-      icon: Target,
-      title: "Respect",
-      description: "We honor every individual's dignity and worth"
-    },
-    {
-      icon: Eye,
-      title: "Transparency",
-      description: "We operate with openness and accountability"
-    },
-    {
-      icon: Heart,
-      title: "Compassion",
-      description: "We act with empathy and care for all people"
-    }
-  ];
-
-  const objectives = [
-    "To empower women, men and children and other vulnerable populations",
-    "To collaborate with government agencies, business and other stakeholders to address societal challenges",
-    "To conduct research and provide evidence-based solutions to address social and economic problems",
-    "To mobilize resources for programs of women, children and youth irrespective of age, tribe, race or religion",
-    "To promote innovations from community members that will provide solutions to challenges in their communities for social and economic development"
-  ];
-
   return (
     <div className="min-h-screen">
-      <SEO title="About Us - Lenity Hearts International" description="Learn about Lenity Hearts International, a youth-led NGO in Kampala, Uganda empowering communities through education, environment, and equity." path="/about" />
+      <SEO
+        title="About Lenity Hearts International | Growing From the Community"
+        description="Learn how Lenity Hearts International works alongside communities through participation, empowerment, collaboration and locally driven action."
+        path="/about"
+      />
       <Navbar />
-      
-      {/* Hero Section */}
-      <section className="pt-32 pb-20 bg-gradient-to-r from-primary to-secondary text-white">
+
+      <section className="bg-gradient-to-r from-primary to-secondary pb-20 pt-32 text-primary-foreground">
         <div className="container mx-auto px-4 text-center">
-          <h1 className="text-5xl md:text-6xl font-bold mb-6">About Us</h1>
-          <p className="text-xl md:text-2xl text-white/90 max-w-3xl mx-auto">
-            Building a better future through community-driven solutions
+          <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-primary-foreground/80">About LHI</p>
+          <h1 className="text-5xl font-bold md:text-6xl">Growing From the Community</h1>
+          <p className="mx-auto mt-6 max-w-3xl text-xl leading-relaxed text-primary-foreground/90">
+            Meaningful and sustainable change starts within communities, with local people actively involved
+            in identifying challenges, developing solutions and creating lasting impact.
           </p>
         </div>
       </section>
 
-      {/* Our Story */}
-      <section className="py-20 bg-background">
+      <section className="bg-background py-20">
         <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto">
-            <h2 className="text-4xl font-bold text-primary mb-8 text-center">Our Story</h2>
-            <div className="space-y-6 text-lg text-foreground/80 leading-relaxed">
-              <p>
-                At Lenity Hearts International, we believe that sustainable change is rooted in 
-                community-driven solutions that honor the dignity, diversity, and potential of all 
-                individuals. We are committed to fostering a culture of collaboration, innovation, 
-                and empowerment that enables communities to address their unique challenges and 
-                harness their strengths.
-              </p>
-              <p>
-                Grounded in the values of Integrity, Respect, Transparency, and Compassion, we 
-                recognize that collective well-being is essential for individual success, and our 
-                efforts focus on creating equitable access to education, healthcare, and economic 
-                opportunities.
-              </p>
-              <p>
-                By engaging with governments, businesses, and community members, we aim to inspire 
-                a new generation of leaders and innovators who will champion solutions for Africa's 
-                most pressing challenges. Our commitment to inclusivity ensures that no one is left 
-                behind, regardless of age, gender, race, or background.
-              </p>
-              <p>
-                Through research, capacity building, and high-impact programs, we strive to create 
-                a legacy of sustainable development that not only uplifts individuals and families 
-                but also strengthens communities across Africa and beyond.
-              </p>
-            </div>
+          <div className="mx-auto max-w-4xl space-y-6 text-lg leading-relaxed text-foreground/80">
+            <p className="text-2xl font-semibold leading-relaxed text-primary">
+              Lenity Hearts International is a community-focused organisation working with communities to
+              create practical solutions to social and economic challenges.
+            </p>
+            <p>Lenity Hearts International is committed to creating meaningful change by working closely with communities.</p>
+            <p>
+              Our approach is rooted in the belief that communities understand their challenges and should be
+              actively involved in shaping the solutions. We therefore focus on community engagement,
+              empowerment, education, health awareness, livelihoods and other practical initiatives that
+              respond to local needs.
+            </p>
+            <p>
+              Rather than pursuing growth for its own sake, we are building LHI from the community
+              level—strengthening our foundation, learning from the people we serve, and developing programmes
+              that can grow sustainably over time.
+            </p>
+            <p>
+              Today, LHI is working to build stronger, healthier, more educated and economically empowered
+              communities through collaboration, participation and locally driven solutions.
+            </p>
+            <p className="font-semibold text-primary">We Rise by Lifting Others.</p>
           </div>
         </div>
       </section>
 
-      {/* Vision & Mission */}
-      <section className="py-20 bg-muted/30">
+      <section className="bg-muted/30 py-20">
         <div className="container mx-auto px-4">
-          <div className="max-w-6xl mx-auto">
-            <div className="grid md:grid-cols-2 gap-8">
-              <Card className="border-primary/20 shadow-lg hover:shadow-xl transition-shadow">
-                <CardContent className="p-8">
-                  <div className="flex items-center gap-3 mb-6">
-                    <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center">
-                      <Eye className="w-8 h-8 text-primary" />
-                    </div>
-                    <h3 className="text-3xl font-bold text-primary">Our Vision</h3>
+          <div className="mx-auto grid max-w-6xl gap-8 md:grid-cols-2">
+            <Card className="border-primary/20 shadow-md">
+              <CardContent className="p-8">
+                <div className="mb-6 flex items-center gap-4">
+                  <div className="flex h-14 w-14 items-center justify-center rounded-md bg-primary/10">
+                    <Eye className="h-7 w-7 text-primary" />
                   </div>
-                  <p className="text-foreground/80 text-lg leading-relaxed">
-                    To foster a community where every individual has access to quality 
-                    education, healthcare, and sustainable economic opportunities.
-                  </p>
-                </CardContent>
-              </Card>
-
-              <Card className="border-secondary/20 shadow-lg hover:shadow-xl transition-shadow">
-                <CardContent className="p-8">
-                  <div className="flex items-center gap-3 mb-6">
-                    <div className="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center">
-                      <Target className="w-8 h-8 text-secondary" />
-                    </div>
-                    <h3 className="text-3xl font-bold text-secondary">Our Mission</h3>
+                  <h2 className="text-3xl font-bold text-primary">Our Vision</h2>
+                </div>
+                <p className="text-lg leading-relaxed text-foreground/80">
+                  A healthy, educated, economically empowered and self-reliant generation of young people and communities.
+                </p>
+              </CardContent>
+            </Card>
+            <Card className="border-secondary/20 shadow-md">
+              <CardContent className="p-8">
+                <div className="mb-6 flex items-center gap-4">
+                  <div className="flex h-14 w-14 items-center justify-center rounded-md bg-secondary/10">
+                    <Target className="h-7 w-7 text-secondary" />
                   </div>
-                  <p className="text-foreground/80 text-lg leading-relaxed">
-                    To promote empowerment and sustainable development through community 
-                    collaboration, capacity building and awareness by providing high-impact 
-                    projects and programs.
-                  </p>
-                </CardContent>
-              </Card>
-            </div>
+                  <h2 className="text-3xl font-bold text-secondary">Our Mission</h2>
+                </div>
+                <p className="text-lg leading-relaxed text-foreground/80">
+                  To empower youth and vulnerable community members through improved access to health and
+                  education, economic opportunities, sustainable agriculture and poultry development for
+                  resilient and prosperous communities.
+                </p>
+              </CardContent>
+            </Card>
           </div>
         </div>
       </section>
 
-      {/* Core Values */}
-      <section className="py-20 bg-background">
+      <section className="bg-background py-20">
         <div className="container mx-auto px-4">
-          <div className="max-w-6xl mx-auto">
-            <div className="text-center mb-16">
-              <h2 className="text-4xl md:text-5xl font-bold text-primary mb-4">
-                Our Core Values
-              </h2>
-              <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-                These principles guide everything we do and shape our impact
+          <div className="mx-auto max-w-6xl">
+            <div className="mb-14 text-center">
+              <h2 className="text-4xl font-bold text-primary md:text-5xl">Our Core Values</h2>
+              <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
+                These principles shape how we listen, collaborate and act with communities.
               </p>
             </div>
-
-            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-              {values.map((value, index) => (
-                <Card
-                  key={index}
-                  className="text-center hover:shadow-lg transition-all hover:-translate-y-1 border-border"
-                >
-                  <CardContent className="p-8">
-                    <div className="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
-                      <value.icon className="w-10 h-10 text-primary" />
+            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+              {values.map((value) => (
+                <Card key={value.title} className="border-border text-center transition-shadow hover:shadow-md">
+                  <CardContent className="p-7">
+                    <div className="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-md bg-primary/10">
+                      <value.icon className="h-7 w-7 text-primary" />
                     </div>
-                    <h4 className="font-bold text-xl mb-3">{value.title}</h4>
+                    <h3 className="mb-3 text-xl font-bold">{value.title}</h3>
                     <p className="text-foreground/70">{value.description}</p>
                   </CardContent>
                 </Card>
@@ -159,39 +129,29 @@ const AboutPage = () => {
         </div>
       </section>
 
-      {/* Our Goal */}
-      <section className="py-20 bg-muted/30">
+      <section className="bg-muted/30 py-20">
         <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto text-center">
-            <h2 className="text-4xl font-bold text-primary mb-6">Our Goal</h2>
-            <p className="text-xl text-foreground/80 leading-relaxed">
-              To make a positive impact and improve the overall well-being of individuals 
-              and communities worldwide.
-            </p>
+          <div className="mx-auto max-w-4xl">
+            <div className="mb-10 text-center">
+              <h2 className="text-4xl font-bold text-primary">What Guides Our Work</h2>
+              <p className="mt-4 text-lg text-muted-foreground">Practical priorities rooted in community needs.</p>
+            </div>
+            <div className="space-y-4">
+              {objectives.map((objective) => (
+                <div key={objective} className="flex items-start gap-4 border-b border-border py-5">
+                  <CheckCircle2 className="mt-1 h-6 w-6 shrink-0 text-secondary" />
+                  <p className="text-lg leading-relaxed text-foreground/80">{objective}</p>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>
 
-      {/* Objectives */}
-      <section className="py-20 bg-background">
-        <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto">
-            <h2 className="text-4xl font-bold text-primary mb-12 text-center">
-              Our Objectives
-            </h2>
-            <div className="space-y-6">
-              {objectives.map((objective, index) => (
-                <Card key={index} className="border-border hover:shadow-md transition-shadow">
-                  <CardContent className="p-6">
-                    <div className="flex items-start gap-4">
-                      <CheckCircle2 className="w-6 h-6 text-secondary flex-shrink-0 mt-1" />
-                      <p className="text-foreground/80 text-lg">{objective}</p>
-                    </div>
-                  </CardContent>
-                </Card>
-              ))}
-            </div>
-          </div>
+      <section className="bg-primary py-16 text-primary-foreground">
+        <div className="container mx-auto px-4 text-center">
+          <p className="text-2xl font-semibold">We are here. We are working with communities. We are learning, building and growing from the ground up.</p>
+          <p className="mt-4 text-lg text-primary-foreground/80">We Rise by Lifting Others.</p>
         </div>
       </section>
 
