@@ -7,7 +7,7 @@ import {
   HeartPulse,
   Megaphone,
   Users,
-  Venus,
+  Heart,
 } from "lucide-react";
 import { Link } from "react-router-dom";
 import Navbar from "@/components/Navbar";
@@ -34,7 +34,7 @@ const communityAreas = [
     description: "We create space for young people to participate, develop skills and contribute to their communities.",
   },
   {
-    icon: Venus,
+    icon: Heart,
     title: "Women & Vulnerable Groups",
     description: "We support dignity, inclusion and opportunity for women and vulnerable community members.",
   },
