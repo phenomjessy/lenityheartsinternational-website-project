@@ -8,6 +8,7 @@ import { Leaf, Heart, Target, Users, BookOpen, TreePine } from "lucide-react";
 import treePlantingChildren from "@/assets/tree-planting-children.jpg";
 import mhasiGirls from "@/assets/mhasi-girls.jpg";
 import MhasiUpdates from "@/components/MhasiUpdates";
+import SeeProgram from "@/components/SeeProgram";
 
 const ProgramsPage = () => {
   const heiFeatures = [
@@ -228,6 +229,8 @@ const ProgramsPage = () => {
           </div>
         </div>
       </section>
+
+      <SeeProgram />
 
       <Footer />
     </div>
