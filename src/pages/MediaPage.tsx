@@ -25,15 +25,15 @@ const MediaPage = () => {
 
       id: 2,
       title: "Volunteer of the Month - November 2025",
-      excerpt: "Meet our incredible volunteer of the month! Their dedication and passion for community service exemplifies what it means to rise by lifting others. Learn about their inspiring contributions to Lenity Hearts International.",
-      author: "Lenity Hearts International",
+      excerpt: "Meet our incredible volunteer of the month! Their dedication and passion for community service exemplifies what it means to rise by lifting others. Learn about their inspiring contributions to Lenity Hearts Organisation.",
+      author: "Lenity Hearts Organisation",
       date: "November 2025",
       slug: "volunteer-of-the-month-november-2025",
       externalLink: "https://www.linkedin.com/posts/lenityheartsinternational_lenityhearts-volunteersmakeadifference-werisebyliftingothers-activity-7400960157540683776-Fxyy"
     },
     {
       id: 1,
-      title: "Empowering Communities: The Journey of Lenity Hearts International",
+      title: "Empowering Communities: The Journey of Lenity Hearts Organisation",
       excerpt: "In a world where challenges such as unequal access to quality education, healthcare, and economic opportunities persist, the need for sustainable community empowerment has never been greater.",
       author: "Ssekyewa Jessy Kavuma",
       date: "February 2, 2025",
@@ -53,7 +53,7 @@ const MediaPage = () => {
   const youtubeVideos = [
     {
       id: "1",
-      title: "Lenity Hearts International - Our Mission",
+      title: "Lenity Hearts Organisation - Our Mission",
       videoId: "YOUR_VIDEO_ID_1", // Replace with actual video IDs
       thumbnail: "https://img.youtube.com/vi/YOUR_VIDEO_ID_1/maxresdefault.jpg"
     },
@@ -61,7 +61,7 @@ const MediaPage = () => {
 
   return (
     <div className="min-h-screen flex flex-col">
-      <SEO title="Community Stories & Updates - Lenity Hearts International" description="Follow stories, photos and updates from Lenity Hearts International's ongoing work with communities." path="/media" />
+      <SEO title="Community Stories & Updates - Lenity Hearts Organisation" description="Follow stories, photos and updates from Lenity Hearts Organisation's ongoing work with communities." path="/media" />
       <Navbar />
       <main className="flex-grow pt-20">
         {/* Hero Section */}
@@ -153,7 +153,7 @@ const MediaPage = () => {
               <div className="aspect-video rounded-lg overflow-hidden shadow-lg">
                 <iframe
                   src="https://www.youtube.com/embed?listType=user_uploads&list=lenityhearts"
-                  title="Lenity Hearts International YouTube Channel"
+                  title="Lenity Hearts Organisation YouTube Channel"
                   className="w-full h-full"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                   allowFullScreen

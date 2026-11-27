@@ -32,7 +32,7 @@ const Newsletter = () => {
     const { firstName: fn, lastName: ln, email: em } = result.data;
     const subject = encodeURIComponent("Newsletter Subscription");
     const body = encodeURIComponent(
-      `Hello Lenity Hearts International team,\n\nPlease subscribe me to your newsletter.\n\nFirst Name: ${fn}\nLast Name: ${ln}\nEmail: ${em}\n\nThank you!`
+      `Hello Lenity Hearts Organisation team,\n\nPlease subscribe me to your newsletter.\n\nFirst Name: ${fn}\nLast Name: ${ln}\nEmail: ${em}\n\nThank you!`
     );
     // Opens the user's email client with a pre-filled message addressed to us,
     // so we automatically receive the subscription email when they hit send.

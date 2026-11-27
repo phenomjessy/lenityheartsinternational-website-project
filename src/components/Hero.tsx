@@ -23,7 +23,7 @@ const Hero = () => {
           <h1 className="text-5xl md:text-7xl font-bold leading-tight">
             We Rise By Lifting Others
           </h1>
-          <p className="text-xl md:text-2xl text-white/90 max-w-2xl mx-auto">Lenity Hearts International is a youth-led non-profit dedicated to empowering communities through education, women & youth support, and environmental sustainability. Together, we create opportunities that restore dignity, hope, and lasting transformation.</p>
+          <p className="text-xl md:text-2xl text-white/90 max-w-2xl mx-auto">Lenity Hearts Organisation is a youth-led non-profit dedicated to empowering communities through education, women & youth support, and environmental sustainability. Together, we create opportunities that restore dignity, hope, and lasting transformation.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-4">
             <Button size="lg" onClick={() => scrollToSection("get-involved")} className="bg-accent hover:bg-accent/90 text-white text-lg px-8 py-6 shadow-lg hover:shadow-xl transition-all">
               Get Involved <ArrowRight className="ml-2" />

@@ -23,15 +23,15 @@ const AboutPage = () => {
   return (
     <div className="min-h-screen">
       <SEO
-        title="About Lenity Hearts International | Growing From the Community"
-        description="Learn how Lenity Hearts International works alongside communities through participation, empowerment, collaboration and locally driven action."
+        title="About Lenity Hearts Organisation | Growing From the Community"
+        description="Learn how Lenity Hearts Organisation works alongside communities through participation, empowerment, collaboration and locally driven action."
         path="/about"
       />
       <Navbar />
 
       <section className="bg-gradient-to-r from-primary to-secondary pb-20 pt-32 text-primary-foreground">
         <div className="container mx-auto px-4 text-center">
-          <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-primary-foreground/80">About LHI</p>
+          <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-primary-foreground/80">About LHO</p>
           <h1 className="text-5xl font-bold md:text-6xl">Growing From the Community</h1>
           <p className="mx-auto mt-6 max-w-3xl text-xl leading-relaxed text-primary-foreground/90">
             Meaningful and sustainable change starts within communities, with local people actively involved
@@ -44,10 +44,10 @@ const AboutPage = () => {
         <div className="container mx-auto px-4">
           <div className="mx-auto max-w-4xl space-y-6 text-lg leading-relaxed text-foreground/80">
             <p className="text-2xl font-semibold leading-relaxed text-primary">
-              Lenity Hearts International is a community-focused organisation working with communities to
+              Lenity Hearts Organisation is a community-focused organisation working with communities to
               create practical solutions to social and economic challenges.
             </p>
-            <p>Lenity Hearts International is committed to creating meaningful change by working closely with communities.</p>
+            <p>Lenity Hearts Organisation is committed to creating meaningful change by working closely with communities.</p>
             <p>
               Our approach is rooted in the belief that communities understand their challenges and should be
               actively involved in shaping the solutions. We therefore focus on community engagement,
@@ -55,12 +55,12 @@ const AboutPage = () => {
               respond to local needs.
             </p>
             <p>
-              Rather than pursuing growth for its own sake, we are building LHI from the community
+              Rather than pursuing growth for its own sake, we are building LHO from the community
               level—strengthening our foundation, learning from the people we serve, and developing programmes
               that can grow sustainably over time.
             </p>
             <p>
-              Today, LHI is working to build stronger, healthier, more educated and economically empowered
+              Today, LHO is working to build stronger, healthier, more educated and economically empowered
               communities through collaboration, participation and locally driven solutions.
             </p>
             <p className="font-semibold text-primary">We Rise by Lifting Others.</p>

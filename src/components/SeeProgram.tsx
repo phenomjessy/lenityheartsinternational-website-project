@@ -54,7 +54,7 @@ const SeeProgram = () => (
           <h2 className="text-4xl md:text-5xl font-bold text-primary">SEE — Skills for Economic Empowerment</h2>
           <p className="text-xl font-semibold text-secondary italic">Learn. Apply. Earn. Thrive.</p>
           <p className="text-lg text-foreground/80 leading-relaxed">
-            Through SEE, LHI equips youth and other economically vulnerable community members with practical,
+            Through SEE, LHO equips youth and other economically vulnerable community members with practical,
             market-relevant skills and supports them to turn those skills into sustainable livelihoods and
             income-generating opportunities.
           </p>

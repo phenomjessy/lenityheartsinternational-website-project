@@ -54,7 +54,7 @@ const Home = () => {
   return (
     <div className="min-h-screen">
       <SEO
-        title="Lenity Hearts International | Building Stronger Communities, Together"
+        title="Lenity Hearts Organisation | Building Stronger Communities, Together"
         description="A community-focused organisation working with communities to create practical solutions through participation, empowerment and locally driven action."
         path="/"
       />
@@ -73,13 +73,13 @@ const Home = () => {
         <div className="container relative z-10 mx-auto px-4 pt-20 text-primary-foreground">
           <div className="max-w-4xl">
             <p className="mb-5 text-sm font-semibold uppercase tracking-widest text-primary-foreground/85">
-              Lenity Hearts International
+              Lenity Hearts Organisation
             </p>
             <h1 className="text-5xl font-bold leading-tight md:text-7xl">
               Building Stronger Communities, Together.
             </h1>
             <p className="mt-7 max-w-3xl text-lg leading-relaxed text-primary-foreground/90 md:text-2xl">
-              Lenity Hearts International works with communities to create practical solutions, empower
+              Lenity Hearts Organisation works with communities to create practical solutions, empower
               people and build healthier, educated, economically empowered and self-reliant communities.
             </p>
             <div className="mt-9 flex flex-col gap-4 sm:flex-row">
@@ -110,7 +110,7 @@ const Home = () => {
             </div>
             <div className="space-y-5 text-lg leading-relaxed text-foreground/80">
               <p>
-                Real change begins with people and communities. At Lenity Hearts International, we work
+                Real change begins with people and communities. At Lenity Hearts Organisation, we work
                 alongside communities to understand local challenges, support locally driven solutions and
                 create opportunities for people to thrive.
               </p>
@@ -182,7 +182,7 @@ const Home = () => {
             <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-secondary">Our Next Chapter</p>
             <h2 className="text-3xl font-bold md:text-4xl">Building from the community level</h2>
             <p className="mt-5 max-w-4xl text-lg leading-relaxed text-primary-foreground/85">
-              LHI is building its future from the community level. Our approach is simple: start where we are,
+              LHO is building its future from the community level. Our approach is simple: start where we are,
               listen to communities, work with the resources available, create meaningful impact, learn, and
               grow responsibly.
             </p>

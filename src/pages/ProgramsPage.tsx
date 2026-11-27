@@ -59,7 +59,7 @@ const ProgramsPage = () => {
 
   return (
     <div className="min-h-screen">
-      <SEO title="Our Programs - Lenity Hearts International" description="Explore our programs: Hearts for the Earth Initiative (HEI), education support, menstrual health, and community empowerment across Uganda." path="/programs" />
+      <SEO title="Our Programs - Lenity Hearts Organisation" description="Explore our programs: Hearts for the Earth Initiative (HEI), education support, menstrual health, and community empowerment across Uganda." path="/programs" />
       <Navbar />
       
       {/* Hero Section */}

@@ -11,7 +11,7 @@ const TeamPage = () => {
     {
       name: "Ssekyewa Jessy",
       role: "Co-Founder & Executive Director",
-      bio: "Jessy is an educator, community leader, and advocate for social transformation. With a background in Education (Mathematics & Geography), he has dedicated his work to empowering young people, supporting girls in schools, and promoting environmental conservation. Jessy believes in leadership rooted in compassion and service, and he continues to guide Lenity Hearts International with a strong commitment to transparency, collaboration, and growth. His vision is simple but powerful — when one person rises, a community rises with them.",
+      bio: "Jessy is an educator, community leader, and advocate for social transformation. With a background in Education (Mathematics & Geography), he has dedicated his work to empowering young people, supporting girls in schools, and promoting environmental conservation. Jessy believes in leadership rooted in compassion and service, and he continues to guide Lenity Hearts Organisation with a strong commitment to transparency, collaboration, and growth. His vision is simple but powerful — when one person rises, a community rises with them.",
       email: "jessy@lenityhearts.org",
       linkedin: "https://www.linkedin.com/in/ssekyewa-jessy-20a4b0206/",
       photo: jessyPhoto
@@ -19,7 +19,7 @@ const TeamPage = () => {
     {
       name: "Muwanguzi Moses",
       role: "Co-Founder & Secretary General",
-      bio: "Moses is a farmer, leader, procurement professional, and strong supporter of sustainable development. He is deeply passionate about environment protection and community empowerment. At Lenity Hearts International, he ensures coordination, communication, and organizational structure within the team. Beyond leadership, Moses is a sportsman and entrepreneur with a heart for service and youth development. He believes that change begins when people are willing to step forward and take responsibility for their communities.",
+      bio: "Moses is a farmer, leader, procurement professional, and strong supporter of sustainable development. He is deeply passionate about environment protection and community empowerment. At Lenity Hearts Organisation, he ensures coordination, communication, and organizational structure within the team. Beyond leadership, Moses is a sportsman and entrepreneur with a heart for service and youth development. He believes that change begins when people are willing to step forward and take responsibility for their communities.",
       email: "moses@lenityhearts.org",
       photo: mosesPhoto
     },
@@ -32,14 +32,14 @@ const TeamPage = () => {
     {
       name: "Elizabeth Namugerwa",
       role: "Co-Founder & Advisor",
-      bio: "Elizabeth is a co-founder and advisor at Lenity Hearts International, with a strong passion for community transformation, women and children empowerment, and economic development. She is known for her brilliance, determination, and hardworking nature, bringing thoughtful insight and guidance to the organization's programs and strategic direction. Through her advisory role, Elizabeth supports initiatives that promote sustainable livelihoods, social inclusion, and long-term community impact, driven by her belief in empowering people to build better futures for themselves and their communities.",
+      bio: "Elizabeth is a co-founder and advisor at Lenity Hearts Organisation, with a strong passion for community transformation, women and children empowerment, and economic development. She is known for her brilliance, determination, and hardworking nature, bringing thoughtful insight and guidance to the organization's programs and strategic direction. Through her advisory role, Elizabeth supports initiatives that promote sustainable livelihoods, social inclusion, and long-term community impact, driven by her belief in empowering people to build better futures for themselves and their communities.",
       email: "elizabeth@lenityhearts.org"
     },
   ];
 
   return (
     <div className="min-h-screen">
-      <SEO title="Our Team - Lenity Hearts International" description="Meet the Lenity Hearts International leaders working alongside communities with compassion, accountability and locally grounded action." path="/team" />
+      <SEO title="Our Team - Lenity Hearts Organisation" description="Meet the Lenity Hearts Organisation leaders working alongside communities with compassion, accountability and locally grounded action." path="/team" />
       <Navbar />
       
       {/* Hero Section */}
@@ -127,7 +127,7 @@ const TeamPage = () => {
           <div className="max-w-4xl mx-auto text-center">
             <h2 className="text-4xl font-bold text-primary mb-6">Become a Member</h2>
             <p className="text-lg text-foreground/80 mb-8 leading-relaxed">
-              Join Lenity Hearts International as a member and be part of a community dedicated 
+              Join Lenity Hearts Organisation as a member and be part of a community dedicated 
               to empowering lives through education, environmental conservation, and sustainable development. 
               Together, we can create lasting change.
             </p>

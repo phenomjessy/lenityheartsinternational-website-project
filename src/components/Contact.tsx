@@ -26,7 +26,7 @@ const Contact = () => {
     e.preventDefault();
     
     const { name, email, subject, message } = formData;
-    const body = `Hello Lenity Hearts International,\n\nMy name is ${name} and my email is ${email}.\n\n${message}\n\nBest regards,\n${name}`;
+    const body = `Hello Lenity Hearts Organisation,\n\nMy name is ${name} and my email is ${email}.\n\n${message}\n\nBest regards,\n${name}`;
     
     const mailtoLink = `mailto:lenityheartsinternational@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     window.open(mailtoLink, '_blank');

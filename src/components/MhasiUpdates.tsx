@@ -20,7 +20,7 @@ const updates: MhasiUpdate[] = [
     title: "🚀 Official Launch of MHASI 2026",
     date: "1 May 2026",
     body: [
-      "Lenity Hearts International officially launched the Menstrual Health Awareness and Support Initiative (MHASI 2026) through a virtual meeting that brought together volunteers, supporters, and community members.",
+      "Lenity Hearts Organisation officially launched the Menstrual Health Awareness and Support Initiative (MHASI 2026) through a virtual meeting that brought together volunteers, supporters, and community members.",
       "During the session, participants were introduced to the vision of the initiative, its objectives, planned activities, and opportunities to get involved. The launch marked the beginning of a campaign dedicated to promoting menstrual health awareness, challenging stigma, and creating safe spaces for meaningful conversations.",
     ],
     highlights: [

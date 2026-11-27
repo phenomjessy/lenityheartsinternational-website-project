@@ -11,15 +11,15 @@ const MediaArticlePage = () => {
   // This would typically come from a CMS or database
   const articles: Record<string, any> = {
     "empowering-communities-journey": {
-      title: "Empowering Communities: The Journey of Lenity Hearts International",
+      title: "Empowering Communities: The Journey of Lenity Hearts Organisation",
       author: "Ssekyewa Jessy Kavuma",
       date: "February 2, 2025",
       content: `
         <h2>Introduction</h2>
-        <p>In a world where challenges such as unequal access to quality education, healthcare, and economic opportunities persist, the need for sustainable community empowerment has never been greater. At Lenity Hearts International, our passion stems from the belief that every individual deserves a chance to thrive. Guided by our motto, "We rise by lifting others," we are dedicated to creating a ripple effect of positive change within communities.</p>
+        <p>In a world where challenges such as unequal access to quality education, healthcare, and economic opportunities persist, the need for sustainable community empowerment has never been greater. At Lenity Hearts Organisation, our passion stems from the belief that every individual deserves a chance to thrive. Guided by our motto, "We rise by lifting others," we are dedicated to creating a ripple effect of positive change within communities.</p>
 
         <h2>The Root of Our Journey</h2>
-        <p>The idea behind Lenity Hearts International was born out of personal experiences and observations of how communities struggle with systemic barriers. Witnessing the disparities in education and healthcare access first-hand inspired me to act. I envisioned an organization where collaboration, transparency, and respect are at the forefront—an organization that not only addresses immediate needs but also lays the foundation for long-term development.</p>
+        <p>The idea behind Lenity Hearts Organisation was born out of personal experiences and observations of how communities struggle with systemic barriers. Witnessing the disparities in education and healthcare access first-hand inspired me to act. I envisioned an organization where collaboration, transparency, and respect are at the forefront—an organization that not only addresses immediate needs but also lays the foundation for long-term development.</p>
 
         <h2>Our Mission and Vision</h2>
         <p>Our mission is clear: to empower communities and ensure that everyone has access to quality education, healthcare, and sustainable livelihoods. We focus on:</p>
@@ -62,7 +62,7 @@ const MediaArticlePage = () => {
         <p>Every smile, every child who stays in school, and every community member who gains access to healthcare is a success story. These moments remind us why we do what we do and inspire us to keep moving forward.</p>
 
         <h2>Looking Ahead</h2>
-        <p>The journey of Lenity Hearts International is just beginning. We envision a future where:</p>
+        <p>The journey of Lenity Hearts Organisation is just beginning. We envision a future where:</p>
         <ul>
           <li>Every child has access to quality education.</li>
           <li>Communities are empowered to sustain themselves economically.</li>
@@ -74,7 +74,7 @@ const MediaArticlePage = () => {
         <p>Change is a collective effort. Whether through donations, volunteering, or simply spreading the word, your support can make a difference. Together, we can create a world where everyone has the opportunity to thrive.</p>
 
         <h2>Conclusion</h2>
-        <p>At Lenity Hearts International, we are more than an organization—we are a movement. A movement rooted in compassion, driven by action, and sustained by the belief that when we rise, we lift others with us. Join us on this journey, and let's empower communities together.</p>
+        <p>At Lenity Hearts Organisation, we are more than an organization—we are a movement. A movement rooted in compassion, driven by action, and sustained by the belief that when we rise, we lift others with us. Join us on this journey, and let's empower communities together.</p>
       `
     }
   };
@@ -100,7 +100,7 @@ const MediaArticlePage = () => {
 
   return (
     <div className="min-h-screen flex flex-col">
-      <SEO title={`${article.title} - Lenity Hearts International`} description={`${article.title} by ${article.author}. Read more on Lenity Hearts International.`.slice(0, 160)} path={`/media/${slug}`} type="article" />
+      <SEO title={`${article.title} - Lenity Hearts Organisation`} description={`${article.title} by ${article.author}. Read more on Lenity Hearts Organisation.`.slice(0, 160)} path={`/media/${slug}`} type="article" />
       <Navbar />
       <main className="flex-grow pt-20">
         <article className="py-16">

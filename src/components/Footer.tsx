@@ -7,7 +7,7 @@ const Footer = () => {
         <div className="max-w-6xl mx-auto">
           <div className="grid md:grid-cols-3 gap-8 mb-8">
             <div>
-              <h3 className="text-xl font-bold mb-4">Lenity Hearts International</h3>
+              <h3 className="text-xl font-bold mb-4">Lenity Hearts Organisation</h3>
               <p className="text-primary-foreground/80 text-sm leading-relaxed">
                 A community-focused organisation working alongside local people to create practical,
                 locally driven solutions. We Rise by Lifting Others.
@@ -67,7 +67,7 @@ const Footer = () => {
 
           <div className="border-t border-primary-foreground/20 pt-8 text-center">
             <p className="text-primary-foreground/70 text-sm flex flex-wrap items-center justify-center gap-2">
-              © 2026 Lenity Hearts International. Made with{" "}
+              © 2026 Lenity Hearts Organisation. Made with{" "}
               <Heart className="w-4 h-4 text-accent fill-accent" /> for communities.
             </p>
           </div>

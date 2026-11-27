@@ -41,7 +41,7 @@ const DonationForm = () => {
     
     const { name, email, donationType, amount, message } = formData;
     const subject = `Donation Inquiry - ${donationType}`;
-    const body = `Hello Lenity Hearts International,
+    const body = `Hello Lenity Hearts Organisation,
 
 My name is ${name} and I am interested in making a donation.
 

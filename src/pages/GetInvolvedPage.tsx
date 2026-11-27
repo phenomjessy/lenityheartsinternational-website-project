@@ -9,7 +9,7 @@ import { Heart, Users, School, HandHeart, Mail, Phone } from "lucide-react";
 const GetInvolvedPage = () => {
   return (
     <div className="min-h-screen">
-      <SEO title="Get Involved - Lenity Hearts International" description="Volunteer, partner, or support Lenity Hearts International as we work alongside communities on practical, locally driven solutions." path="/get-involved" />
+      <SEO title="Get Involved - Lenity Hearts Organisation" description="Volunteer, partner, or support Lenity Hearts Organisation as we work alongside communities on practical, locally driven solutions." path="/get-involved" />
       <Navbar />
       
       {/* Hero Section */}
