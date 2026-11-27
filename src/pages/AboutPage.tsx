@@ -1,6 +1,7 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
+import Departments from "@/components/Departments";
 import { Card, CardContent } from "@/components/ui/card";
 import { Heart, Target, Eye, Sparkles, CheckCircle2 } from "lucide-react";
 
@@ -147,6 +148,8 @@ const AboutPage = () => {
           </div>
         </div>
       </section>
+
+      <Departments />
 
       <section className="bg-primary py-16 text-primary-foreground">
         <div className="container mx-auto px-4 text-center">
